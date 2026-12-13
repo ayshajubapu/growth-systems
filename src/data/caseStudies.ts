@@ -46,9 +46,9 @@ export const caseStudies: CaseStudy[] = [
   {
     slug: "vj-real-estate",
     title: "How SmartPixel Built an SEO-First Real Estate Website for VJ Real Estate",
-    metaTitle: "VJ Real Estate Case Study — SEO-First Property Website | SmartPixel",
+    metaTitle: "VJ Real Estate Case Study — SEO Web Build | SmartPixel",
     metaDescription:
-      "How SmartPixel designed and built an SEO-first luxury real estate website for VJ Real Estate: dynamic property pages, location pages, blog architecture and structured data.",
+      "How SmartPixel built an SEO-first real estate website for VJ Real Estate with crawlable property pages, locality pages, and schema.",
     client: "VJ Real Estate",
     industry: "Luxury real estate",
     location: "Pune, Maharashtra",

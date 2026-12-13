@@ -58,20 +58,13 @@ const ServicePage = (p: ServiceProps) => {
 
     let activePrefix = defaultPrefix;
 
-    if (
-      cleanSlug.includes("aeo") ||
-      cleanSlug.includes("answer-engine")
-    ) {
-      activePrefix = "aeo-services";
-    } else if (cleanSlug.includes("seo")) {
+    if (cleanSlug.includes("seo")) {
       activePrefix = "seo-services";
     } else if (
       cleanSlug.includes("ecommerce") ||
       cleanSlug.includes("e-commerce")
     ) {
       activePrefix = "ecommerce-website";
-    } else if (cleanSlug.includes("whatsapp")) {
-      activePrefix = "whatsapp-automation";
     }
 
     return {

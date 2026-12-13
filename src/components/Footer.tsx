@@ -1,6 +1,26 @@
 import { Mail, MapPin, MessageCircle, Phone } from "lucide-react";
+import { buildWhatsAppUrl } from "@/config/seo";
+import { trackEvent } from "@/lib/tracking";
 
 const cols = [
+  {
+    title: "SEO Services",
+    links: [
+      { l: "SEO Agency Chennai", h: "/seo-services-chennai" },
+      { l: "Local SEO Chennai", h: "/local-seo-services-chennai" },
+      { l: "Web Design Chennai", h: "/services/web-design-chennai" },
+      { l: "Digital Marketing", h: "/services/digital-marketing-chennai" },
+      { l: "E-Commerce Chennai", h: "/ecommerce-website-chennai" },
+    ],
+  },
+  {
+    title: "SEO Locations",
+    links: [
+      { l: "SEO Chrompet", h: "/seo-services-chrompet" },
+      { l: "SEO Pallavaram", h: "/seo-services-pallavaram" },
+      { l: "SEO Tambaram", h: "/seo-services-tambaram" },
+    ],
+  },
   {
     title: "Services",
     links: [
@@ -42,8 +62,8 @@ const cols = [
         h: "/",
       },
       {
-        l: "Portfolio",
-        h: "/portfolio",
+        l: "Our Work",
+        h: "/our-work",
       },
       {
         l: "Case Studies",
@@ -140,6 +160,7 @@ const Footer = () => {
             <div className="mt-8 sm:mt-10 grid grid-cols-1 sm:grid-cols-2 gap-3">
               <a
                 href="tel:+919886069488"
+                onClick={() => trackEvent("phone_click", { page: "footer", service: "general" })}
                 className="glass p-4 flex items-center gap-3 hover:border-accent/30 transition-colors"
                 aria-label="Call SmartPixel on primary business number"
               >
@@ -183,9 +204,10 @@ const Footer = () => {
               </a>
 
               <a
-                href="https://wa.me/919886069488"
+                href={buildWhatsAppUrl("SEO & Web Consultation", "Footer")}
                 target="_blank"
                 rel="noopener noreferrer"
+                onClick={() => trackEvent("whatsapp_click", { page: "footer", service: "general" })}
                 className="glass p-4 flex items-center gap-3 hover:border-accent/30 transition-colors"
                 aria-label="Chat with SmartPixel on WhatsApp"
               >

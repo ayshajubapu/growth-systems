@@ -11,7 +11,7 @@ const ORIGIN = "https://smartpixel.in";
 const ROUTES: { path: string; label: string }[] = [
   { path: "/", label: "Home" },
   { path: "/services", label: "Services" },
-  { path: "/portfolio", label: "Portfolio" },
+  { path: "/our-work", label: "Our Work" },
   { path: "/about", label: "About" },
   { path: "/blog", label: "Blog" },
   { path: "/contact", label: "Contact" },
@@ -33,11 +33,11 @@ const ROUTES: { path: string; label: string }[] = [
   { path: "/web-design-nungambakkam", label: "Web Design Nungambakkam" },
   { path: "/web-design-chitlapakkam", label: "Web Design Chitlapakkam" },
   
-  // FIXED: High-value transactional blog paths registered to static route matrix
-  { path: "/blog/ecommerce-jewelry-storefront-chennai", label: "Blog: E-commerce Jewelry Storefront" },
-  { path: "/blog/local-seo-architecture-t-nagar", label: "Blog: T Nagar Web Architecture" },
-  { path: "/blog/spa-vs-ssr-chennai-startups", label: "Blog: SPA vs SSR Performance" },
-  { path: "/blog/whatsapp-automation-react-applications", label: "Blog: Web WhatsApp Automation" },
+  { path: "/local-seo-services-chennai", label: "Local SEO Services Chennai" },
+  { path: "/seo-services-chrompet", label: "SEO Services Chrompet" },
+  { path: "/seo-services-pallavaram", label: "SEO Services Pallavaram" },
+  { path: "/seo-services-tambaram", label: "SEO Services Tambaram" },
+  { path: "/blog/how-much-does-seo-cost-in-india", label: "Blog: SEO Cost in India" },
 ];
 
 type Status = "pending" | "ok" | "fail";

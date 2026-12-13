@@ -13,8 +13,6 @@ import {
   MessageSquare,
 } from "lucide-react";
 
-import { Helmet } from "react-helmet-async";
-
 /* =========================================================
    LAZY LOAD ORB
    ========================================================= */
@@ -141,88 +139,6 @@ const HorizontalScroll = () => {
 
   return (
     <section className="relative bg-background">
-
-      {/* ===================================================
-          SEO
-          =================================================== */}
-
-      <Helmet>
-
-        <title>
-          Web Design & Development Company in Chennai | SmartPixel
-        </title>
-
-        <meta
-          name="description"
-          content="SmartPixel is a Chennai web design and development company building fast, conversion-focused websites, ecommerce stores, web apps and SEO systems for businesses in Chennai and across India."
-        />
-
-        <meta
-          name="robots"
-          content="index, follow"
-        />
-
-        <meta
-          name="author"
-          content="SmartPixel"
-        />
-
-        <link
-          rel="canonical"
-          href="https://smartpixel.in/"
-        />
-
-        <meta
-          property="og:title"
-          content="Web Design & Development Company in Chennai | SmartPixel"
-        />
-
-        <meta
-          property="og:description"
-          content="SmartPixel builds conversion-focused websites, ecommerce stores, web applications and SEO systems for businesses in Chennai and across India."
-        />
-
-        <meta
-          property="og:type"
-          content="website"
-        />
-
-        <meta
-          property="og:url"
-          content="https://smartpixel.in/"
-        />
-
-        <meta
-          property="og:image"
-          content="https://smartpixel.in/og-banner.jpg"
-        />
-
-        <meta
-          property="og:site_name"
-          content="SmartPixel"
-        />
-
-        <meta
-          name="twitter:card"
-          content="summary_large_image"
-        />
-
-        <meta
-          name="twitter:title"
-          content="Web Design & Development Company in Chennai | SmartPixel"
-        />
-
-        <meta
-          name="twitter:description"
-          content="Conversion-focused websites, ecommerce, web apps and SEO systems for businesses in Chennai."
-        />
-
-        <meta
-          name="twitter:image"
-          content="https://smartpixel.in/og-banner.jpg"
-        />
-
-      </Helmet>
 
       {/* ===================================================
           HERO

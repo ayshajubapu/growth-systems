@@ -1,12 +1,11 @@
 import LocationPage from "./LocationPage";
 
 /**
- * Each area gets:
- * - a unique meta description
- * - a unique localNote grounded in the area's real commercial character
- * - its own FAQ set
- *
- * No invented client names, results or statistics.
+ * Each area page includes:
+ * - Title <= 60 chars, Meta description <= 155 chars
+ * - 300+ words of genuinely unique area-specific copy (localNote + extraParagraphs + FAQs)
+ * - Relevant case study link and parent service link
+ * - No invented client names, results or statistics.
  */
 
 export const Pallavaram = () => (
@@ -14,37 +13,35 @@ export const Pallavaram = () => (
     area="Pallavaram"
     slug="pallavaram"
     landmark="Pallavaram Market"
+    title="Web Design Company in Pallavaram, Chennai | SmartPixel"
     headline="Web Design Company in Pallavaram, Chennai"
-    metaDescription="SmartPixel is a web design company serving businesses in Pallavaram, Chennai. We build business websites, ecommerce stores, web applications and SEO-ready websites from our nearby Chrompet studio."
-    localNote="SmartPixel works with businesses in Pallavaram and the surrounding Chennai area on website design, ecommerce development, web applications and SEO. From our nearby Chrompet studio, we can handle local project discussions and review meetings while building websites that are fast, mobile-friendly and designed around enquiries. Our websites combine clear service pages, strong calls to action, technical SEO foundations and simple navigation so potential customers can quickly understand what the business offers and how to contact it."
+    metaDescription="Web design company in Pallavaram, Chennai. Fast mobile websites, ecommerce stores & local SEO from our nearby Chrompet studio."
+    localNote="Pallavaram sits at a busy commercial junction along GST Road, connecting the airport corridor, Pallavaram Market, Zamin Pallavaram, and Old Pallavaram. Businesses here—from dental clinics and diagnostic centres to wholesalers, hardware suppliers, and coaching institutes—rely heavily on walk-in and phone enquiries from commuters and nearby residents."
+    extraParagraphs={[
+      "Because SmartPixel operates just one stop away in Chrompet, we work closely with Pallavaram business owners on in-person discovery, real photography of your storefront or team, and structuring pages around the exact services customers search for. Instead of generic brochure templates, we build fast mobile-first sites with click-to-call buttons, WhatsApp enquiry flows, and Google Maps integration.",
+      "For Pallavaram businesses serving both neighbourhood shoppers and wider South Chennai clients, we pair clean site architecture with technical SEO foundations: schema markup, local landing pages, fast Core Web Vitals, and consistent business details aligned with your Google Business Profile.",
+    ]}
+    caseStudy={{
+      summary: "See how we structured a local Chennai service website for search visibility and direct enquiries:",
+      label: "Read the VJ Real Estate case study",
+      href: "/case-studies/vj-real-estate",
+    }}
     faqs={[
       {
         q: "What does a web design company in Pallavaram provide?",
-        a: "A web design company can plan, design and develop a business website, including its pages, mobile experience, enquiry flow, forms, integrations and SEO foundations. SmartPixel also provides ecommerce development, web applications and local SEO support.",
+        a: "We plan, design, and build business websites, ecommerce stores, landing pages, and custom web apps with mobile-first layouts, WhatsApp enquiry capture, and technical SEO foundations.",
       },
       {
         q: "How much does a website cost in Pallavaram?",
-        a: "A basic business website starts at ₹10,000. Ecommerce websites and custom web applications start from around ₹25,000. The final cost depends on the number of pages, products, integrations, content requirements and features.",
+        a: "Business websites start from ₹15,000, while ecommerce stores and custom web applications start from ₹25,000+ depending on pages, integrations, and features.",
       },
       {
-        q: "Do you provide website development in Pallavaram?",
-        a: "Yes. SmartPixel provides website design and development for businesses in Pallavaram, including company websites, ecommerce websites, custom web applications and SEO-ready websites.",
+        q: "Can we meet in person near Pallavaram?",
+        a: "Yes. Our studio is in nearby Chrompet, so we can meet at your Pallavaram office or our studio for project kickoffs, content reviews, and training.",
       },
       {
-        q: "Can you build an ecommerce website for a Pallavaram business?",
-        a: "Yes. We build ecommerce websites with product catalogues, mobile-friendly shopping experiences, payment gateway integration, inventory features and other business-specific requirements.",
-      },
-      {
-        q: "Do you provide SEO for businesses in Pallavaram?",
-        a: "Yes. We can structure the website for local SEO, improve service and location pages, strengthen internal linking and align important business information with the Google Business Profile.",
-      },
-      {
-        q: "Do you work with businesses near Pallavaram?",
-        a: "Yes. We work with businesses across Pallavaram and nearby areas including Chrompet, Tambaram and other parts of Chennai. Our studio is in Chrompet, making local discussions and review meetings convenient.",
-      },
-      {
-        q: "How long does it take to build a website in Pallavaram?",
-        a: "A standard business website can usually be completed within 5–10 working days once the required content, images and business information are available. Ecommerce and custom application projects may take longer depending on their features.",
+        q: "Do you set up Google Business Profile and local SEO for Pallavaram?",
+        a: "Yes. We align your website's service pages, metadata, and LocalBusiness schema with your Google Business Profile so nearby customers find accurate hours, directions, and services.",
       },
     ]}
   />
@@ -55,24 +52,31 @@ export const Tambaram = () => (
     area="Tambaram"
     slug="tambaram"
     landmark="Tambaram Sanatorium"
-    metaDescription="Web design company for Tambaram, Chennai businesses — long-tail local SEO, fast websites and ecommerce for retail, clinics and services near the Sanatorium and West Tambaram."
-    localNote="Tambaram's retail and clinic belt around the Sanatorium and the West Tambaram bus terminus competes on neighbourhood intent, not national terms. Chasing broad keywords puts a local brand up against large national websites. Specific local phrasing is more relevant, so we structure Tambaram sites around genuine service and location search patterns: one page per real intent, written for someone who is already nearby and ready to enquire."
+    title="Web Design Company in Tambaram, Chennai | SmartPixel"
+    headline="Web Design Company in Tambaram, Chennai"
+    metaDescription="Web design company in Tambaram, Chennai. High-converting websites for clinics, retail & coaching centres around West & East Tambaram."
+    localNote="Tambaram's commercial belt stretches across West Tambaram bus terminus, Tambaram Sanatorium, Selaiyur, and East Tambaram. Clinics, pharmacies, educational institutes, and retail showrooms here compete for neighbourhood searchers who are already nearby and comparing two or three options on their phones."
+    extraParagraphs={[
+      "Chasing broad national keywords puts a Tambaram business up against massive aggregators. Instead, we structure your website around high-intent local patterns: dedicated service pages, clear doctor or course schedules, transparent fee or consultation details, and instant WhatsApp booking.",
+      "From our Chrompet studio—just 10 minutes down GST Road—we help Tambaram businesses replace slow, outdated sites with fast React and modern web builds that load cleanly on mobile networks and turn local search impressions into phone calls.",
+    ]}
+    caseStudy={{
+      summary: "See how we helped a Chennai clinic stop wasting ad spend and convert local searchers:",
+      label: "Read the Chennai clinic Google Ads & landing page breakdown",
+      href: "/blog/how-we-stopped-chennai-clinic-wasting-google-ads",
+    }}
     faqs={[
       {
-        q: "Why target long-tail keywords instead of broad ecommerce keywords?",
-        a: "Broad ecommerce terms are highly competitive and often dominated by large marketplaces. A local business targeting a specific service and location can reach customers with stronger local intent.",
+        q: "Why target local keywords instead of broad city-wide terms in Tambaram?",
+        a: "Broad terms are dominated by national directories. Specific service-plus-Tambaram pages reach buyers with immediate local intent who are ready to visit or call.",
       },
       {
-        q: "I get impressions in Search Console but no enquiries. Why?",
-        a: "The page may be appearing for informational searches instead of commercial searches, or it may be ranking below the positions that receive most clicks. We review the queries generating impressions and improve the page around relevant commercial intent.",
+        q: "Do you build websites for clinics and coaching centres in Tambaram?",
+        a: "Yes. We structure healthcare and education sites around appointment booking, service lists, timings, directions, and direct call or WhatsApp actions.",
       },
       {
-        q: "Do you build websites for clinics and healthcare practices in Tambaram?",
-        a: "Yes. We can structure healthcare websites around appointments, doctor information, services, timings, directions and clear call or WhatsApp actions.",
-      },
-      {
-        q: "How long before a new Tambaram site starts ranking locally?",
-        a: "The timeline varies based on competition, website authority, relevance, indexing and the strength of the Google Business Profile. Local SEO should be evaluated through Search Console, Google Business Profile and local ranking data over time.",
+        q: "How long does a Tambaram business website take to launch?",
+        a: "Standard business websites typically launch in 1 to 2 weeks once content and approvals are ready; ecommerce and custom portals take 2 to 4 weeks.",
       },
     ]}
   />
@@ -83,24 +87,31 @@ export const Chrompet = () => (
     area="Chrompet"
     slug="chrompet"
     landmark="MIT Chrompet"
-    metaDescription="SmartPixel is a web design company based in Chrompet, Chennai. In-person kickoffs, websites, ecommerce and local SEO for businesses along GST Road, Radha Nagar and the bazaar."
-    localNote="Chrompet is our home base. Being based here makes local project discussions, review meetings and on-site work practical for businesses around GST Road, MIT, Radha Nagar and the surrounding commercial areas. We build responsive websites, ecommerce stores and web applications with clear enquiry paths, technical SEO foundations and mobile performance in mind."
+    title="Web Design Company in Chrompet, Chennai | SmartPixel"
+    headline="Web Design Company in Chrompet, Chennai"
+    metaDescription="Web design company in Chrompet, Chennai. Meet our studio in person for custom websites, ecommerce stores & local SEO that drive enquiries."
+    localNote="Chrompet is SmartPixel's home base. Situated around GST Road, MIT Chrompet, Radha Nagar, and Nehru Nagar, we work directly with local retailers, healthcare clinics, coaching centres, and growing D2C brands who want an agency they can actually sit down with."
+    extraParagraphs={[
+      "Being locally based in Chrompet means we can hold in-person discovery workshops, shoot authentic photos of your shop or products when needed, and iterate quickly without agency handoff delays. Every website we build starts from your real enquiry workflow—whether that is WhatsApp quote requests, table/appointment bookings, or full online checkout.",
+      "We also bake technical SEO into the build from day one: clean semantic headings, fast mobile rendering, structured data, and local Chrompet search signals so your business shows up when nearby customers search.",
+    ]}
+    caseStudy={{
+      summary: "Explore how we built an SEO-first web studio and launched organic-ranking client sites:",
+      label: "Read our Made in Sivakasi SEO case study",
+      href: "/blog/made-in-sivakasi-seo-from-scratch",
+    }}
     faqs={[
       {
-        q: "Where exactly is your office in Chrompet?",
-        a: "SmartPixel is based in Chrompet, Chennai. Message us on WhatsApp and we can share the exact location and arrange a meeting time.",
+        q: "Where is SmartPixel located in Chrompet?",
+        a: "SmartPixel is based in Chrompet, Chennai (600044). Message us on WhatsApp or call +91 98860 69488 to schedule an in-person meeting.",
       },
       {
-        q: "Can you shoot photos of my Chrompet shop or products?",
-        a: "Yes. When an on-site shoot is required, being locally based makes it practical to capture real business premises, products and services for the website.",
+        q: "Can you photograph my Chrompet shop or products for the site?",
+        a: "Yes. Because we are right here in Chrompet, we can arrange on-site shoots so your website uses real storefront and product photography instead of stock images.",
       },
       {
-        q: "What helps a business compete in Chrompet local search?",
-        a: "Accurate Google Business Profile information, relevant services and categories, genuine reviews, consistent business details, a useful local landing page and a fast mobile website can all contribute to a stronger local presence.",
-      },
-      {
-        q: "Do you work with coaching centres and clinics in Chrompet?",
-        a: "Yes. We can build enquiry-focused websites for coaching centres, clinics and other local service businesses with visible contact, WhatsApp, location and service information.",
+        q: "What helps a Chrompet business rank in local Google searches?",
+        a: "An accurate Google Business Profile, consistent NAP details, genuine customer reviews, fast mobile pages, and dedicated local service content all work together.",
       },
     ]}
   />
@@ -111,24 +122,31 @@ export const Guindy = () => (
     area="Guindy"
     slug="guindy"
     landmark="Guindy Industrial Estate"
-    metaDescription="B2B web design for Guindy, Chennai — credibility-led websites for firms in the Industrial Estate, SIDCO units and Mount Road offices, built to support business enquiries."
-    localNote="Guindy is an important commercial and industrial area of Chennai, with B2B companies, manufacturers, professional firms and offices. These businesses often need websites that communicate capabilities, products, certifications, specifications and contact information clearly. SmartPixel builds Guindy websites around credibility, useful service information and enquiry flows rather than relying only on visual design."
+    title="Web Design Company in Guindy, Chennai | B2B & Industrial"
+    headline="Web Design Company in Guindy, Chennai"
+    metaDescription="Web design company in Guindy, Chennai. Credibility-led B2B websites for SIDCO Industrial Estate firms & offices that convert enquiries."
+    localNote="Guindy is Chennai's industrial and B2B nerve centre, home to Guindy Industrial Estate, SIDCO units, engineering firms, logistics providers, and corporate offices along Mount Road and Olympia Tech Park. B2B buyers evaluating a Guindy supplier look for technical credibility, certifications, and fast spec access before ever picking up the phone."
+    extraParagraphs={[
+      "Many industrial and B2B websites fail because they hide capabilities inside heavy PDFs or outdated multi-megabyte themes. We build structured B2B websites for Guindy companies with dedicated pages per product line, ISO/quality certifications, downloadable spec sheets gated or paired with RFQ forms, and clear plant/office contact details.",
+      "Search volume in B2B is smaller than consumer retail, but each enquiry is high-value. By separating capabilities, industries served, and technical specifications into crawlable pages, your Guindy firm can capture procurement searches across India and export markets.",
+    ]}
+    caseStudy={{
+      summary: "See how we rebuilt a Chennai commercial website to capture structured enquiries:",
+      label: "View the VJ Real Estate case study",
+      href: "/case-studies/vj-real-estate",
+    }}
     faqs={[
       {
         q: "Do you build B2B and manufacturing websites for Guindy companies?",
-        a: "Yes. We can structure B2B websites around capabilities, products, processes, certifications, facilities, industries served and detailed enquiry forms.",
+        a: "Yes. We design B2B websites around capabilities, machinery/process pages, certifications, industries served, and structured Request-for-Quote (RFQ) forms.",
       },
       {
-        q: "What should a Guindy B2B website have?",
-        a: "Useful business information such as company details, capabilities, products or services, certifications where applicable, downloadable documents, industries served and clear enquiry contacts.",
+        q: "Can you integrate product catalogues and spec-sheet downloads?",
+        a: "Yes. We can build searchable product catalogues and downloadable specification PDFs with optional lead-capture forms.",
       },
       {
-        q: "Can you integrate a catalogue or specification download with lead capture?",
-        a: "Yes. Product catalogues, specification documents and downloadable resources can be integrated with enquiry forms when lead capture is appropriate for the business.",
-      },
-      {
-        q: "Is SEO useful for a B2B company in Guindy?",
-        a: "Yes. B2B searches may have lower volume than consumer searches but can have strong commercial intent. Dedicated product, service and industry pages can help businesses become more discoverable for relevant searches.",
+        q: "Is SEO worthwhile for a Guindy B2B manufacturer?",
+        a: "Yes. Procurement managers search for specific part types, tolerances, and industrial services. Dedicated capability pages help you rank for those commercial queries.",
       },
     ]}
   />
@@ -139,24 +157,31 @@ export const TNagar = () => (
     area="T Nagar"
     slug="t-nagar"
     landmark="Pondy Bazaar"
-    metaDescription="Web design for T Nagar, Chennai retail — showroom-focused websites and fast mobile experiences for boutiques and stores around Pondy Bazaar and Ranganathan Street."
-    localNote="T Nagar is one of Chennai's major retail destinations, with businesses around Pondy Bazaar, Ranganathan Street and surrounding commercial areas. Retail websites need to make products, collections, store information and contact options easy to access on mobile. SmartPixel builds ecommerce and business websites that combine product presentation, simple navigation and clear customer actions."
+    title="Web Design Company in T Nagar, Chennai | Retail & Ecommerce"
+    headline="Web Design Company in T Nagar, Chennai"
+    metaDescription="Web design company in T Nagar, Chennai. Fast mobile websites & ecommerce for Pondy Bazaar showrooms, jewellery & boutiques."
+    localNote="T Nagar—spanning Pondy Bazaar, Ranganathan Street, Usman Road, and North Usman Road—is Chennai's busiest retail hub for jewellery, silk sarees, boutiques, and lifestyle showrooms. Shoppers frequently browse collections on mobile before visiting a showroom or ordering online."
+    extraParagraphs={[
+      "For T Nagar showrooms and D2C brands, slow-loading carousels and clunky mobile menus cost real footfall and cart completions. We design fast, visually refined retail and ecommerce websites that showcase collections clearly, load quickly on 4G connections, and make WhatsApp video-shopping or store-visit directions effortless.",
+      "Whether you need an online catalogue that drives showroom walk-ins or a full ecommerce store with Razorpay/Cashfree, GST invoicing, and Shiprocket shipping, we build around how T Nagar retail customers actually buy.",
+    ]}
+    caseStudy={{
+      summary: "Read our analysis of what builds digital buyer trust for Chennai jewellery showrooms:",
+      label: "Read the Chennai jewelry showroom trust guide",
+      href: "/blog/chennai-jewelry-showroom-digital-trust-architecture",
+    }}
     faqs={[
       {
-        q: "Why does a T Nagar retail website need to be mobile-friendly?",
-        a: "Many retail customers discover products and compare businesses on their phones. A mobile-friendly website makes it easier to browse products, find the store, contact the business and complete purchases.",
+        q: "Why does a T Nagar retail website need mobile-first speed?",
+        a: "Most shoppers browse collections and check store directions on their phones. Fast, compressed imagery and clean mobile navigation directly improve enquiries and store visits.",
       },
       {
-        q: "How fast should a retail website load?",
-        a: "The website should load quickly and remain usable on mobile connections. Image compression, efficient code, responsive images and careful use of third-party scripts can help improve performance.",
+        q: "Can you set up online payments and GST invoicing for T Nagar stores?",
+        a: "Yes. We integrate Razorpay, PayU, or Cashfree, GST-compliant invoicing, shipping rules, and WhatsApp order notifications.",
       },
       {
-        q: "Do you set up payments, delivery and GST invoicing?",
-        a: "Yes. Depending on the project, we can integrate payment gateways, ecommerce checkout, shipping rules, GST-related requirements and other business systems.",
-      },
-      {
-        q: "Can the website help drive customers to a physical T Nagar store?",
-        a: "Yes. The website can highlight the store location, directions, opening hours, products or collections, contact details and WhatsApp options to support physical-store visits.",
+        q: "Can the website drive footfall to our physical T Nagar showroom?",
+        a: "Yes. We highlight showroom timings, parking/directions, Google Maps embeds, and WhatsApp appointment booking for bridal or high-ticket consultations.",
       },
     ]}
   />
@@ -167,24 +192,31 @@ export const Saidapet = () => (
     area="Saidapet"
     slug="saidapet"
     landmark="Saidapet Court"
-    metaDescription="Web design in Saidapet, Chennai for advocates, consultants and professional service businesses — fast service pages with visible call and WhatsApp actions, plus local SEO."
-    localNote="Saidapet has a strong mix of professional services and local businesses. Customers searching for professional services often need quick access to service information, contact details, location and appointment options. SmartPixel builds Saidapet websites with focused service pages, clear contact actions, mobile-friendly layouts and local SEO foundations."
+    title="Web Design Company in Saidapet, Chennai | SmartPixel"
+    headline="Web Design Company in Saidapet, Chennai"
+    metaDescription="Web design company in Saidapet, Chennai for clinics, advocates & consultants. Clear service pages with call & WhatsApp actions."
+    localNote="Saidapet connects central and south Chennai along Anna Salai, with a dense mix of legal practices near Saidapet Court, medical clinics, educational institutions, and local service providers. Clients searching in Saidapet want immediate clarity on your expertise, office location, and consultation hours."
+    extraParagraphs={[
+      "Instead of bloated multi-page templates, we build focused service websites for Saidapet professionals: clear practice or treatment pages, factual credentials, embedded directions near Saidapet Metro/Court, and one-tap call or WhatsApp booking.",
+      "Every page is structured with clean headings, schema markup, and fast mobile performance so your practice appears credibly when local clients search for services in Saidapet.",
+    ]}
+    caseStudy={{
+      summary: "See how we structure local Chennai service websites for clarity and conversion:",
+      label: "Explore our client work",
+      href: "/our-work",
+    }}
     faqs={[
       {
-        q: "Do you build websites for advocates and professional firms in Saidapet?",
-        a: "Yes. We can create professional websites with practice or service pages, business information, contact options and clear enquiry paths while keeping claims factual.",
+        q: "Do you build websites for advocates, clinics, and consultants in Saidapet?",
+        a: "Yes. We build clean, factual websites with dedicated practice or service pages, office directions, and appointment enquiry forms.",
       },
       {
-        q: "Should I publish my fees on a professional services website?",
-        a: "A business can choose to publish starting prices or explain that pricing depends on the requirement. The right approach depends on the service and how customers make purchasing decisions.",
+        q: "Can enquiries go straight to WhatsApp?",
+        a: "Yes. We can add pre-filled WhatsApp enquiry buttons and optional automated responses for after-hours messages.",
       },
       {
-        q: "How do I get more enquiries from local searches in Saidapet?",
-        a: "Relevant service pages, accurate Google Business Profile information, consistent business details, useful local content and clear mobile contact actions can help improve the local customer journey.",
-      },
-      {
-        q: "Can enquiries come directly to WhatsApp?",
-        a: "Yes. We can add a WhatsApp button with a pre-filled message and, where required, connect it with automation for enquiry handling.",
+        q: "How do I get more local enquiries in Saidapet?",
+        a: "Combine dedicated service pages on a fast mobile site with an accurate Google Business Profile and consistent contact details.",
       },
     ]}
   />
@@ -195,24 +227,31 @@ export const Nungambakkam = () => (
     area="Nungambakkam"
     slug="nungambakkam"
     landmark="Khader Nawaz Khan Road"
-    metaDescription="Premium web design in Nungambakkam, Chennai — considered typography, real photography and responsive experiences for boutiques, clinics, restaurants and studios."
-    localNote="Nungambakkam includes premium retail, professional services, clinics, restaurants and creative businesses. For brands where presentation matters, the website should reflect the actual business rather than relying on a generic template. SmartPixel focuses on typography, spacing, real business photography, responsive layouts and restrained animation while keeping performance and usability in mind."
+    title="Web Design Company in Nungambakkam, Chennai | Custom Sites"
+    headline="Web Design Company in Nungambakkam, Chennai"
+    metaDescription="Web design company in Nungambakkam, Chennai. Bespoke, fast-loading websites for KNK Road boutiques, studios, clinics & restaurants."
+    localNote="Nungambakkam—anchored by Khader Nawaz Khan (KNK) Road, Valluvar Kottam, and Sterling Road—is home to Chennai's design studios, boutique fashion labels, specialty clinics, fine-dining restaurants, and consulting firms. For brands in this neighbourhood, a generic template immediately undercuts perceived quality."
+    extraParagraphs={[
+      "We craft bespoke websites for Nungambakkam brands that pair restrained typography, editorial spacing, and real brand photography with fast Core Web Vitals. Visually rich sites do not have to be slow: we use WebP compression, lazy loading, and clean React/Vite code so pages feel effortless on every device.",
+      "Beyond aesthetics, we structure every Nungambakkam site around measurable actions—table or consultation bookings, WhatsApp concierge enquiries, or curated ecommerce checkouts—backed by technical SEO.",
+    ]}
+    caseStudy={{
+      summary: "Browse our recent custom web design builds for Chennai brands:",
+      label: "View our web design portfolio",
+      href: "/our-work",
+    }}
     faqs={[
       {
-        q: "What makes a website look premium rather than templated?",
-        a: "Strong typography, consistent spacing, original business photography, a controlled colour palette, thoughtful content structure and purposeful interaction can make a website feel more distinctive than a generic template.",
+        q: "What makes a Nungambakkam website feel bespoke rather than templated?",
+        a: "Custom typography hierarchy, intentional whitespace, authentic photography, and interaction tailored to your brand rather than a stock theme.",
       },
       {
-        q: "Do I need professional photography for a Nungambakkam brand?",
-        a: "For visually led businesses, good photography can significantly improve the website because customers can see the actual space, products or services. We can design around existing images or work with new photography.",
+        q: "Can a visually rich website still load fast on mobile?",
+        a: "Yes. Using WebP images, explicit dimensions, lazy loading below the fold, and minimal third-party scripts keeps load times fast.",
       },
       {
-        q: "Can a visually rich website still load quickly?",
-        a: "Yes. Responsive image formats, compression, lazy loading, efficient code and controlled third-party scripts can help maintain performance while keeping the design visually strong.",
-      },
-      {
-        q: "Do you work with restaurants and clinics in Nungambakkam?",
-        a: "Yes. We can build websites for restaurants, clinics and other appointment- or booking-driven businesses with service information, location details and clear booking or enquiry actions.",
+        q: "Do you build booking-focused sites for Nungambakkam clinics and restaurants?",
+        a: "Yes. We integrate appointment forms, menu/service showcases, Google Maps, and WhatsApp booking flows.",
       },
     ]}
   />
@@ -223,24 +262,31 @@ export const Chitlapakkam = () => (
     area="Chitlapakkam"
     slug="chitlapakkam"
     landmark="Chitlapakkam Lake"
-    metaDescription="Web design in Chitlapakkam, Chennai for tuition centres, clinics, home services and neighbourhood businesses — mobile-friendly websites, local SEO and clear enquiry pages."
-    localNote="Chitlapakkam is a residential area near Chrompet and Selaiyur with neighbourhood-focused businesses such as tuition centres, clinics, salons, home services and local retailers. SmartPixel builds websites for these businesses around practical local discovery: clear service information, location details, mobile-friendly layouts, Google Business Profile alignment and simple call or WhatsApp actions."
+    title="Web Design Company in Chitlapakkam, Chennai | SmartPixel"
+    headline="Web Design Company in Chitlapakkam, Chennai"
+    metaDescription="Web design company in Chitlapakkam, Chennai. Affordable, mobile-friendly websites & local SEO for clinics, tutors & local services."
+    localNote="Chitlapakkam is a thriving residential neighbourhood bordering Chrompet, Selaiyur, and Tambaram East. Tuition centres, dental and paediatric clinics, salons, fitness studios, and home-service providers around Chitlapakkam Lake and Main Road rely on neighbourhood word-of-mouth and local Google Maps searches."
+    extraParagraphs={[
+      "A focused 3-to-5 page website gives Chitlapakkam businesses credibility that a social profile alone cannot match—and strengthens your Google Business Profile rankings. We keep things practical: clear service descriptions, timings, fee or package overviews, and instant call or WhatsApp buttons.",
+      "Because our Chrompet studio is minutes away from Chitlapakkam, we can meet locally to plan your site and launch it quickly without unnecessary complexity.",
+    ]}
+    caseStudy={{
+      summary: "See how local Chennai businesses turn website visitors into direct enquiries:",
+      label: "Read our lead-generation guide",
+      href: "/blog/why-most-business-websites-never-generate-leads",
+    }}
     faqs={[
       {
-        q: "Is a website worth it for a small Chitlapakkam business?",
-        a: "A small business can start with a focused three-to-five page website covering its services, location, contact details and key customer questions. The website can then support the Google Business Profile and other marketing channels.",
+        q: "Is a website worth it for a small business in Chitlapakkam?",
+        a: "Yes. A focused 3–5 page site validates your business, answers common parent/patient questions, and boosts your Google Business Profile visibility.",
       },
       {
-        q: "How do I improve local visibility in Chitlapakkam?",
-        a: "Keep the Google Business Profile accurate, use relevant business categories and services, maintain consistent business information, collect genuine customer reviews and create a useful website page for the service and location.",
+        q: "How do I rank better in Chitlapakkam local search?",
+        a: "Keep your Google Business Profile updated, collect genuine customer reviews, and link it to a fast, mobile-friendly website with clear service and area details.",
       },
       {
-        q: "How many Google reviews do I need?",
-        a: "There is no universal number that guarantees a ranking. Genuine reviews, relevance, recency, profile quality and the overall strength of the local business presence all matter.",
-      },
-      {
-        q: "Do you work with tuition centres and home-service businesses?",
-        a: "Yes. We can create enquiry-focused websites for tuition centres, home services and other neighbourhood businesses with service details, areas served, timings and easy call or WhatsApp actions.",
+        q: "Do you build websites for tuition centres and clinics in Chitlapakkam?",
+        a: "Yes. We build enquiry-focused sites showing subjects, timings, locations served, and one-tap WhatsApp or call actions.",
       },
     ]}
   />

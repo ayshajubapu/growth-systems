@@ -12,10 +12,14 @@ import {
   MessageSquare,
 } from "lucide-react";
 import WeightedHeading from "@/components/WeightedHeading";
+import { trackEvent, getOriginContext } from "@/lib/tracking";
 
 const Contact = () => {
   const [formState, setFormState] = useState({
     name: "",
+    businessName: "",
+    websiteOrMaps: "",
+    area: "",
     email: "",
     phone: "",
     message: "",
@@ -24,21 +28,29 @@ const Contact = () => {
   const handleSubmit = (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
 
+    const origin = getOriginContext();
+    trackEvent("form_submit", {
+      page: "/contact",
+      service: origin.origin_service || "SEO / Web Enquiry",
+    });
+
     const whatsappNumber = "919886069488";
 
     const whatsappMessage = [
-      "Hi SmartPixel,",
+      "Hi Smart Pixel,",
       "",
-      "I'd like to discuss a project.",
+      "I'd like to request an SEO audit / project proposal.",
       "",
       `Name: ${formState.name.trim()}`,
+      `Business Name: ${formState.businessName.trim() || "Not specified"}`,
+      `Website / Google Maps: ${formState.websiteOrMaps.trim() || "Not specified"}`,
+      `Area: ${formState.area.trim() || "Chennai"}`,
       `Phone: ${formState.phone.trim()}`,
       `Email: ${formState.email.trim()}`,
+      `Source Page: ${origin.landing_page}`,
       "",
-      "Project Details:",
+      "Requirements:",
       formState.message.trim(),
-      "",
-      "Please get back to me regarding this project.",
     ].join("\n");
 
     const whatsappUrl =
@@ -58,7 +70,7 @@ const Contact = () => {
 
         <meta
           name="description"
-          content="Get in touch with SmartPixel — a premium website development company in Chennai. Call +91 98860 69488, chat via WhatsApp, or submit an inquiry instantly. Serving Chrompet, Pallavaram, Tambaram, and Guindy."
+          content="Contact SmartPixel in Chrompet, Chennai for web design, SEO, ecommerce & WhatsApp automation. Call +91 98860 69488 or chat on WhatsApp."
         />
 
         <link
@@ -318,6 +330,79 @@ const Contact = () => {
                   />
                 </div>
 
+              </div>
+
+              {/* BUSINESS + AREA */}
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div className="space-y-1.5">
+                  <label
+                    htmlFor="businessName"
+                    className="text-[11px] uppercase tracking-wider text-muted-foreground"
+                  >
+                    Business Name
+                  </label>
+                  <input
+                    id="businessName"
+                    name="businessName"
+                    type="text"
+                    value={formState.businessName}
+                    onChange={(e) =>
+                      setFormState((prev) => ({
+                        ...prev,
+                        businessName: e.target.value,
+                      }))
+                    }
+                    className="w-full bg-background border border-border rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:border-accent/60 transition-colors"
+                    placeholder="e.g., Sri Balaji Dental"
+                  />
+                </div>
+
+                <div className="space-y-1.5">
+                  <label
+                    htmlFor="area"
+                    className="text-[11px] uppercase tracking-wider text-muted-foreground"
+                  >
+                    Area / Neighbourhood
+                  </label>
+                  <input
+                    id="area"
+                    name="area"
+                    type="text"
+                    value={formState.area}
+                    onChange={(e) =>
+                      setFormState((prev) => ({
+                        ...prev,
+                        area: e.target.value,
+                      }))
+                    }
+                    className="w-full bg-background border border-border rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:border-accent/60 transition-colors"
+                    placeholder="e.g., Chrompet, Pallavaram, Tambaram"
+                  />
+                </div>
+              </div>
+
+              {/* WEBSITE OR GOOGLE MAPS LINK */}
+              <div className="space-y-1.5">
+                <label
+                  htmlFor="websiteOrMaps"
+                  className="text-[11px] uppercase tracking-wider text-muted-foreground"
+                >
+                  Website or Google Maps Link
+                </label>
+                <input
+                  id="websiteOrMaps"
+                  name="websiteOrMaps"
+                  type="text"
+                  value={formState.websiteOrMaps}
+                  onChange={(e) =>
+                    setFormState((prev) => ({
+                      ...prev,
+                      websiteOrMaps: e.target.value,
+                    }))
+                  }
+                  className="w-full bg-background border border-border rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:border-accent/60 transition-colors"
+                  placeholder="https://... or Google Maps share link"
+                />
               </div>
 
               {/* EMAIL */}

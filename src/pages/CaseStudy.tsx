@@ -62,7 +62,7 @@ const CaseStudiesIndex = () => {
         <p className="text-muted-foreground text-base sm:text-lg leading-relaxed max-w-3xl font-light mb-12">
           Longer-form write-ups of client projects — what the business needed, how the site was structured, and the
           search work behind it. Shorter before/after snapshots live in the{" "}
-          <Link to="/portfolio" className="text-accent underline font-medium">portfolio</Link>.
+          <Link to="/our-work" className="text-accent underline font-medium">our work</Link>.
         </p>
 
         <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
@@ -229,7 +229,7 @@ const Detail = ({ study }: { study: CaseStudyType }) => {
       faqs={[]}
       internalLinks={[
         { label: "All case studies", href: "/case-studies" },
-        { label: "Portfolio snapshots", href: "/portfolio" },
+        { label: "Our Work", href: "/our-work" },
         { label: "Website design and build", href: "/services/web-design-chennai" },
         { label: "Search visibility work", href: "/seo-services-chennai" },
         { label: "Start a project", href: "/contact" },

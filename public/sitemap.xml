@@ -1,243 +1,367 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-  <!-- =========================================
-       CORE PAGES
-  ========================================== -->
-
   <url>
     <loc>https://smartpixel.in/</loc>
-    <lastmod>2026-08-27</lastmod>
+    <lastmod>2026-12-13</lastmod>
   </url>
-
   <url>
     <loc>https://smartpixel.in/services</loc>
-    <lastmod>2026-08-27</lastmod>
+    <lastmod>2026-12-13</lastmod>
   </url>
-
   <url>
-    <loc>https://smartpixel.in/portfolio</loc>
-    <lastmod>2026-08-27</lastmod>
+    <loc>https://smartpixel.in/our-work</loc>
+    <lastmod>2026-12-13</lastmod>
   </url>
-
   <url>
     <loc>https://smartpixel.in/about</loc>
-    <lastmod>2026-08-27</lastmod>
+    <lastmod>2026-12-13</lastmod>
   </url>
-
-  <url>
-    <loc>https://smartpixel.in/blog</loc>
-    <lastmod>2026-08-27</lastmod>
-  </url>
-
   <url>
     <loc>https://smartpixel.in/contact</loc>
-    <lastmod>2026-08-27</lastmod>
+    <lastmod>2026-12-13</lastmod>
   </url>
-
-
-  <!-- =========================================
-       MAIN SERVICE PAGES
-  ========================================== -->
-
   <url>
-    <loc>https://smartpixel.in/services/web-design-chennai</loc>
-    <lastmod>2026-08-27</lastmod>
+    <loc>https://smartpixel.in/blog</loc>
+    <lastmod>2026-12-13</lastmod>
   </url>
-
-  <url>
-    <loc>https://smartpixel.in/services/web-app-development</loc>
-    <lastmod>2026-08-27</lastmod>
-  </url>
-
-  <url>
-    <loc>https://smartpixel.in/services/mobile-app-development</loc>
-    <lastmod>2026-08-27</lastmod>
-  </url>
-
-  <url>
-    <loc>https://smartpixel.in/services/digital-marketing-chennai</loc>
-    <lastmod>2026-08-27</lastmod>
-  </url>
-
-  <url>
-    <loc>https://smartpixel.in/seo-services-chennai</loc>
-    <lastmod>2026-08-27</lastmod>
-  </url>
-
-  <url>
-    <loc>https://smartpixel.in/ecommerce-website-chennai</loc>
-    <lastmod>2026-08-27</lastmod>
-  </url>
-
-  <url>
-    <loc>https://smartpixel.in/whatsapp-automation-chennai</loc>
-    <lastmod>2026-08-27</lastmod>
-  </url>
-
-
-  <!-- =========================================
-       WEB DESIGN LOCATION PAGES
-  ========================================== -->
-
-  <url>
-    <loc>https://smartpixel.in/web-design-pallavaram</loc>
-    <lastmod>2026-08-27</lastmod>
-  </url>
-
-  <url>
-    <loc>https://smartpixel.in/web-design-tambaram</loc>
-    <lastmod>2026-08-27</lastmod>
-  </url>
-
-  <url>
-    <loc>https://smartpixel.in/web-design-chrompet</loc>
-    <lastmod>2026-08-27</lastmod>
-  </url>
-
-  <url>
-    <loc>https://smartpixel.in/web-design-guindy</loc>
-    <lastmod>2026-08-27</lastmod>
-  </url>
-
-  <url>
-    <loc>https://smartpixel.in/web-design-t-nagar</loc>
-    <lastmod>2026-08-27</lastmod>
-  </url>
-
-  <url>
-    <loc>https://smartpixel.in/web-design-saidapet</loc>
-    <lastmod>2026-08-27</lastmod>
-  </url>
-
-  <url>
-    <loc>https://smartpixel.in/web-design-nungambakkam</loc>
-    <lastmod>2026-08-27</lastmod>
-  </url>
-
-  <url>
-    <loc>https://smartpixel.in/web-design-chitlapakkam</loc>
-    <lastmod>2026-08-27</lastmod>
-  </url>
-
-
-  <!-- =========================================
-       SEO LOCATION PAGES
-  ========================================== -->
-
-  <url>
-    <loc>https://smartpixel.in/seo-services-pallavaram</loc>
-    <lastmod>2026-08-27</lastmod>
-  </url>
-
-  <url>
-    <loc>https://smartpixel.in/seo-services-tambaram</loc>
-    <lastmod>2026-08-27</lastmod>
-  </url>
-
-  <url>
-    <loc>https://smartpixel.in/seo-services-chrompet</loc>
-    <lastmod>2026-08-27</lastmod>
-  </url>
-
-  <url>
-    <loc>https://smartpixel.in/seo-services-guindy</loc>
-    <lastmod>2026-08-27</lastmod>
-  </url>
-
-  <url>
-    <loc>https://smartpixel.in/seo-services-t-nagar</loc>
-    <lastmod>2026-08-27</lastmod>
-  </url>
-
-  <url>
-    <loc>https://smartpixel.in/seo-services-saidapet</loc>
-    <lastmod>2026-08-27</lastmod>
-  </url>
-
-  <url>
-    <loc>https://smartpixel.in/seo-services-nungambakkam</loc>
-    <lastmod>2026-08-27</lastmod>
-  </url>
-
-  <url>
-    <loc>https://smartpixel.in/seo-services-chitlapakkam</loc>
-    <lastmod>2026-08-27</lastmod>
-  </url>
-
-
-  <!-- =========================================
-       ECOMMERCE LOCATION PAGES
-  ========================================== -->
-
-  <url>
-    <loc>https://smartpixel.in/ecommerce-website-pallavaram</loc>
-    <lastmod>2026-08-27</lastmod>
-  </url>
-
-  <url>
-    <loc>https://smartpixel.in/ecommerce-website-tambaram</loc>
-    <lastmod>2026-08-27</lastmod>
-  </url>
-
-  <url>
-    <loc>https://smartpixel.in/ecommerce-website-chrompet</loc>
-    <lastmod>2026-08-27</lastmod>
-  </url>
-
-  <url>
-    <loc>https://smartpixel.in/ecommerce-website-guindy</loc>
-    <lastmod>2026-08-27</lastmod>
-  </url>
-
-  <url>
-    <loc>https://smartpixel.in/ecommerce-website-t-nagar</loc>
-    <lastmod>2026-08-27</lastmod>
-  </url>
-
-  <url>
-    <loc>https://smartpixel.in/ecommerce-website-saidapet</loc>
-    <lastmod>2026-08-27</lastmod>
-  </url>
-
-  <url>
-    <loc>https://smartpixel.in/ecommerce-website-nungambakkam</loc>
-    <lastmod>2026-08-27</lastmod>
-  </url>
-
-  <url>
-    <loc>https://smartpixel.in/ecommerce-website-chitlapakkam</loc>
-    <lastmod>2026-08-27</lastmod>
-  </url>
-
-
-  <!-- =========================================
-       CASE STUDIES
-  ========================================== -->
-
   <url>
     <loc>https://smartpixel.in/case-studies</loc>
-    <lastmod>2026-08-27</lastmod>
+    <lastmod>2026-12-13</lastmod>
   </url>
-
   <url>
     <loc>https://smartpixel.in/case-studies/vj-real-estate</loc>
-    <lastmod>2026-08-27</lastmod>
+    <lastmod>2026-12-13</lastmod>
   </url>
-
-
-  <!-- =========================================
-       LEGAL PAGES
-  ========================================== -->
-
   <url>
-    <loc>https://smartpixel.in/privacy-policy</loc>
-    <lastmod>2026-08-27</lastmod>
+    <loc>https://smartpixel.in/seo-services-chennai</loc>
+    <lastmod>2026-12-13</lastmod>
   </url>
-
   <url>
-    <loc>https://smartpixel.in/terms</loc>
-    <lastmod>2026-08-27</lastmod>
+    <loc>https://smartpixel.in/local-seo-services-chennai</loc>
+    <lastmod>2026-12-13</lastmod>
   </url>
-
+  <url>
+    <loc>https://smartpixel.in/ecommerce-website-chennai</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/whatsapp-automation-chennai</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/services/web-design-chennai</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/services/web-app-development</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/services/mobile-app-development</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/services/digital-marketing-chennai</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/web-design-pallavaram</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/web-design-tambaram</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/web-design-chrompet</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/web-design-guindy</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/web-design-t-nagar</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/web-design-saidapet</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/web-design-nungambakkam</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/web-design-chitlapakkam</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/seo-services-pallavaram</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/seo-services-tambaram</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/seo-services-chrompet</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/seo-services-guindy</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/seo-services-t-nagar</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/seo-services-saidapet</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/seo-services-nungambakkam</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/seo-services-chitlapakkam</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/ecommerce-website-pallavaram</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/ecommerce-website-tambaram</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/ecommerce-website-chrompet</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/ecommerce-website-guindy</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/ecommerce-website-t-nagar</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/ecommerce-website-saidapet</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/ecommerce-website-nungambakkam</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/ecommerce-website-chitlapakkam</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/blog/how-smartpixel-started</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/blog/made-in-sivakasi-seo-from-scratch</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/blog/made-in-sivakasi-organic-sales-first-month</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/blog/why-your-website-isnt-ranking-on-google</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/blog/local-seo-checklist-for-small-businesses</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/blog/seo-vs-google-ads-which-delivers-better-roi</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/blog/how-much-does-seo-cost-in-india</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/blog/25-seo-mistakes-costing-you-customers</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/blog/how-to-tell-if-your-seo-agency-is-doing-anything</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/blog/how-to-read-google-search-console-report</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/blog/technical-vs-onpage-vs-local-seo</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/blog/why-seo-rankings-stall-after-a-few-months</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/blog/do-you-need-seo-if-running-google-ads</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/blog/how-much-does-a-website-cost-in-chennai</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/blog/15-signs-your-business-needs-a-new-website</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/blog/why-most-business-websites-never-generate-leads</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/blog/website-speed-hidden-sales-killer</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/blog/custom-website-vs-wordpress</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/blog/do-you-need-website-if-on-instagram</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/blog/website-builder-vs-custom-coded</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/blog/how-to-brief-a-web-design-agency</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/blog/redesign-without-losing-google-rankings</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/blog/is-my-website-mobile-friendly-real-test</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/blog/what-is-a-cms-do-you-need-one</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/blog/website-vs-landing-page</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/blog/whatsapp-automation-save-20-hours-per-week</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/blog/whatsapp-business-vs-cloud-api</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/blog/10-ways-to-automate-customer-communication</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/blog/whatsapp-app-vs-api-chennai</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/blog/meta-verification-rejected-fixes</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/blog/whatsapp-template-rejected</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/blog/whatsapp-24-hour-window-explained</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/blog/whatsapp-automation-cost-chennai</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/blog/how-ai-is-transforming-small-businesses</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/blog/7-business-processes-you-should-automate-today</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/blog/ai-chatbots-vs-human-support</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/blog/why-high-google-impressions-fail-to-generate-enquiries</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/blog/chennai-jewelry-showroom-digital-trust-architecture</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/blog/how-we-stopped-chennai-clinic-wasting-google-ads</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/blog/3-friction-points-killing-chennai-d2c-checkout</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/blog/shopify-vs-woocommerce-chennai</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/blog/razorpay-vs-payu-vs-cashfree</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/blog/why-ecommerce-store-gets-visitors-no-sales</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/blog/reduce-cart-abandonment-india</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/blog/ecommerce-website-cost-chennai</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/blog/gst-invoicing-online-stores-mistakes</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/blog/should-you-offer-cash-on-delivery</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/blog/how-many-product-photos-ecommerce</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/blog/what-is-a-payment-gateway</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/blog/boutique-vs-10000-sku-ecommerce-build</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://smartpixel.in/blog/mobile-app-cost-chennai</loc>
+    <lastmod>2026-12-13</lastmod>
+  </url>
 </urlset>

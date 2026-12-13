@@ -19,8 +19,10 @@ export type SearchIntent = "informational" | "commercial" | "transactional" | "n
 
 export type Post = {
   slug: string;
-  category: "SEO" | "Web Development" | "WhatsApp Automation" | "AI & Automation" | "Search Analytics" | "Luxury Retail" | "Local Lead Gen" | "Ecommerce Optimization";
+  category: "SEO" | "Web Development" | "WhatsApp Automation" | "AI & Automation" | "Search Analytics" | "Luxury Retail" | "Local Lead Gen" | "Ecommerce Optimization" | "Mobile App Development";
   title: string;
+  metaTitle?: string;
+  metaDescription?: string;
   excerpt: string;
   date: string;             // human
   datePublishedIso: string; // ISO
@@ -261,6 +263,8 @@ export const posts: Post[] = [
     slug: "why-your-website-isnt-ranking-on-google",
     category: "SEO",
     title: "Why Your Website Isn't Ranking on Google (And How to Fix It)",
+    metaTitle: "Why Is My New Website Not Ranking on Google? | SmartPixel",
+    metaDescription: "New website not ranking? Fix indexing blocks, client-side JS rendering, missing canonicals, and thin service pages in the right order.",
     excerpt:
       "If you built a website and expected Google traffic to arrive on its own, you are inside the most common — and most expensive — misconception in Indian SMB marketing. Here is the actual reason your site is invisible, and the exact order in which to fix it.",
     date: "Jul 2026",
@@ -560,6 +564,8 @@ export const posts: Post[] = [
     slug: "how-much-does-seo-cost-in-india",
     category: "SEO",
     title: "How Much Does SEO Cost in India in 2026? (Honest Pricing Guide)",
+    metaTitle: "How Much Does SEO Cost Per Month in India 2026? | SmartPixel",
+    metaDescription: "SEO agency cost in India in 2026: ₹15,000–₹45,000/month for SMBs. See what each pricing tier includes and red flags to avoid.",
     excerpt:
       "The real numbers behind Indian SEO pricing — from ₹5,000 freelancers to ₹5 lakh agency retainers. What you get at each tier, what to expect and where the pricing lies.",
     date: "Jul 2026",
@@ -576,8 +582,12 @@ export const posts: Post[] = [
     searchIntent: "commercial",
     targetLocation: "India",
     relatedService: "SEO",
-    internalLinkTargets: ["/seo-services-chennai", "/contact"],
+    internalLinkTargets: ["/seo-services-chennai", "/local-seo-services-chennai", "/contact"],
     body: [
+      callout(
+        "Quick answer (general Indian market ranges, not a Smart Pixel quote): Most small and mid-size Indian businesses spend ₹15,000 to ₹45,000/month for credible technical, content, and local SEO. Freelance starter packages run ₹3,000–₹8,000/month, while multi-city or enterprise retainers range from ₹60,000 to ₹2,50,000+/month. If you only need Maps and city visibility, see our local SEO services in Chennai.",
+        "Market Price Summary"
+      ),
       p("SEO pricing in India spans two orders of magnitude — from ₹3,000 per month on Fiverr to ₹5 lakh per month at top-tier agencies working with listed companies. The reason nobody publishes their price is that 'SEO' means twelve different things depending on who is selling it. Here is what each tier actually delivers and where the honest fit lies for a growing Indian SMB."),
       h2("Tier 1: ₹3,000 – ₹8,000/month — Freelance and template packages"),
       p("This tier is dominated by freelancers on marketplaces and 'digital marketing' shops running dozens of clients simultaneously. What you get:"),
@@ -742,6 +752,8 @@ export const posts: Post[] = [
   slug: "how-to-tell-if-your-seo-agency-is-doing-anything",
   category: "SEO",
   title: "How to Tell If Your SEO Agency Is Actually Doing Anything",
+  metaTitle: "How to Tell If My SEO Agency Is Working | SmartPixel",
+  metaDescription: "5 concrete checks in Google Search Console and your site code to verify if your SEO agency is actually doing real work.",
   excerpt:
     "Vague monthly reports and 'trust the process' are not proof of work. Here are five concrete things to ask for before your next SEO review.",
   date: "Jul 2026",
@@ -2007,6 +2019,8 @@ export const posts: Post[] = [
   slug: "meta-verification-rejected-fixes",
   category: "WhatsApp Automation",
   title: "Meta Business Verification Got Rejected — The Actual Fixes",
+  metaTitle: "Meta Business Verification Rejected? Real Fixes | SmartPixel",
+  metaDescription: "Fix Meta Business Verification rejections: legal name mismatches, GST/utility document rules, and domain verification steps.",
   excerpt:
     "Meta's rejection emails are vague on purpose. Here are the specific document and information mismatches that actually cause rejections, and how to fix each one before resubmitting.",
   date: "Jul 2026",
@@ -2144,6 +2158,8 @@ export const posts: Post[] = [
   slug: "whatsapp-24-hour-window-explained",
   category: "WhatsApp Automation",
   title: "What Happens When a Customer Replies Outside WhatsApp's 24-Hour Window",
+  metaTitle: "WhatsApp 24-Hour Messaging Window Explained | SmartPixel",
+  metaDescription: "How WhatsApp's 24-hour customer service window works on Cloud API, and when approved message templates are required to reply.",
   excerpt:
     "This one rule trips up almost everyone new to WhatsApp automation. Here is what the customer service window actually means, and the template workaround businesses need in place.",
   date: "Jul 2026",
@@ -2665,6 +2681,8 @@ export const posts: Post[] = [
   slug: "razorpay-vs-payu-vs-cashfree",
   category: "Ecommerce Optimization",
   title: "Razorpay vs PayU vs Cashfree: Which Payment Gateway for an Indian Ecommerce Store",
+  metaTitle: "Cashfree vs Razorpay vs PayU for India (2026) | SmartPixel",
+  metaDescription: "Cashfree vs Razorpay vs PayU compared on transaction fees, T+1/T+2 settlement speed, UPI success rates, and SMB support.",
   excerpt:
     "Settlement time and support quality for small merchants matter more than fee percentages that all look similar on paper.",
   date: "Aug 2026",
@@ -2757,6 +2775,8 @@ export const posts: Post[] = [
   slug: "reduce-cart-abandonment-india",
   category: "Ecommerce Optimization",
   title: "How to Reduce Cart Abandonment on an Indian Ecommerce Site",
+  metaTitle: "Best Practices to Reduce Cart Abandonment India | SmartPixel",
+  metaDescription: "Reduce cart abandonment in India: show shipping upfront, offer UPI + verified COD, cut OTP friction, and add WhatsApp recovery.",
   excerpt:
     "India-specific abandonment causes — COD hesitancy, surprise shipping costs, OTP friction — not generic global ecommerce advice.",
   date: "Aug 2026",
@@ -2940,6 +2960,8 @@ export const posts: Post[] = [
   slug: "how-many-product-photos-ecommerce",
   category: "Ecommerce Optimization",
   title: "How Many Product Photos Does an Ecommerce Listing Actually Need?",
+  metaTitle: "How Many Product Photos Do Ecommerce Listings Need? | SmartPixel",
+  metaDescription: "Most ecommerce products convert best with 4–6 purposeful photos: front, scale, detail, lifestyle, and packaging.",
   excerpt:
     "The right photo count ties to product category, not a universal number that works for every listing.",
   date: "Aug 2026",
@@ -3062,6 +3084,69 @@ export const posts: Post[] = [
     cta("contact"),
   ],
 },
+  {
+    slug: "mobile-app-cost-chennai",
+    category: "Mobile App Development",
+    title: "Mobile App Development Cost in Chennai (2026 Realistic Guide)",
+    metaTitle: "Mobile App Cost in Chennai (2026 Budget Guide) | SmartPixel",
+    metaDescription: "Mobile app development in Chennai costs ₹1.5L–₹3L for an MVP and ₹3.5L–₹7L+ for full iOS/Android builds. See what drives pricing.",
+    excerpt:
+      "A realistic mobile app in Chennai costs ₹1.5 lakh to ₹3 lakh for a focused MVP and ₹3.5 lakh to ₹7 lakh+ for full iOS and Android builds with custom backends. Here is what drives the budget.",
+    date: "Dec 2026",
+    datePublishedIso: "2026-12-10",
+    read: "6 min",
+    author: AUTHOR,
+    imageAlt: "Mobile app development cost breakdown for Chennai startups and SMBs",
+    primaryKeyword: "mobile app cost chennai",
+    secondaryKeywords: [
+      "mobile app development cost in chennai",
+      "react native app cost india",
+      "ios android app budget chennai",
+    ],
+    searchIntent: "commercial",
+    targetLocation: "Chennai",
+    relatedService: "Mobile App Development",
+    internalLinkTargets: [
+      "/services/mobile-app-development",
+      "/services/web-app-development",
+      "/blog/website-vs-landing-page",
+      "/contact",
+    ],
+    body: [
+      p("A focused MVP mobile app in Chennai typically costs between ₹1.5 lakh and ₹3 lakh, while a full-featured iOS and Android app with custom backend APIs, payments, and an admin dashboard ranges from ₹3.5 lakh to ₹7 lakh+. Cross-platform frameworks like React Native usually save 30–40% compared to building two separate native codebases."),
+      h2("What Actually Drives Mobile App Pricing"),
+      p("Quotes vary widely because 'an app' can mean anything from a 10-screen booking utility to a real-time logistics platform. Four factors determine 80% of your budget:"),
+      ul([
+        "Number of unique screens and user roles (customer vs driver/staff vs admin).",
+        "Backend complexity: OTP authentication, database design, push notifications, and third-party APIs (Razorpay, Google Maps, WhatsApp Cloud API).",
+        "Cross-platform (React Native / Flutter) vs separate native Swift and Kotlin builds.",
+        "Post-launch maintenance, OS updates, and App Store / Google Play review compliance.",
+      ]),
+      h2("Typical Cost Tiers in Chennai"),
+      ul([
+        "MVP / Single-Role App (₹1.5L – ₹3L, 6–8 weeks): 10–15 screens, OTP login, core workflow, Play Store + App Store submission.",
+        "Growth Business App (₹3.5L – ₹6L, 8–12 weeks): Two user roles, Razorpay/UPI payments, push notifications, web admin panel.",
+        "Custom Marketplace / Real-Time App (₹6L+, 12+ weeks): Live GPS tracking, chat, automated payouts, and multi-tenant admin.",
+      ]),
+      h2("How to Keep Your Initial Budget Under Control"),
+      p("Start by validating whether you need a mobile app on day one or whether a responsive web app will prove demand faster. Read our comparison on web app vs mobile app first, or explore our mobile app development services in Chennai for a scoped estimate."),
+      faq([
+        {
+          q: "How much does a basic business mobile app cost in Chennai?",
+          a: "A focused MVP app in React Native covering iOS and Android typically starts around ₹1.5 lakh to ₹3 lakh depending on backend and integration scope.",
+        },
+        {
+          q: "Are Apple App Store and Google Play developer fees included?",
+          a: "Store accounts are registered directly in your company name ($25 one-time for Google Play and $99/year for Apple Developer) so you retain full ownership.",
+        },
+        {
+          q: "How long does it take to launch an app?",
+          a: "A focused MVP takes 6 to 8 weeks from design sign-off to store submission, including testing on physical Android and iOS devices.",
+        },
+      ]),
+      cta("contact", "Get a realistic scope & timeline for your mobile app"),
+    ],
+  },
 ];
 
 // ─────────────────────────────────────────────────────────────────────────

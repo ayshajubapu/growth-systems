@@ -1,19 +1,40 @@
 {
+  "cleanUrls": true,
+  "trailingSlash": false,
   "redirects": [
     {
       "source": "/:path*",
       "has": [{ "type": "host", "value": "www.smartpixel.in" }],
       "destination": "https://smartpixel.in/:path*",
       "permanent": true
-    }
-  ],
-  "rewrites": [
+    },
     {
-      "source": "/((?!sitemap\\.xml|robots\\.txt|favicon\\.ico|favicon-48\\.png|favicon-192\\.png|apple-touch-icon\\.png|logo\\.png|og-banner\\.jpg|llms\\.txt|assets/).*)",
-      "destination": "/index.html"
+      "source": "/:path*",
+      "has": [{ "type": "header", "key": "x-forwarded-proto", "value": "http" }],
+      "destination": "https://smartpixel.in/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path+/",
+      "destination": "/:path+",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio",
+      "destination": "/our-work",
+      "permanent": true
+    },
+    {
+      "source": "/services/digital-marketing",
+      "destination": "/services/digital-marketing-chennai",
+      "permanent": true
+    },
+    {
+      "source": "/blog/custom-website-vs-wordpress-which-is-right",
+      "destination": "/blog/custom-website-vs-wordpress",
+      "permanent": true
     }
   ],
-
   "headers": [
     {
       "source": "/(.*)",

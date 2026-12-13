@@ -127,6 +127,8 @@ const DigitalMarketingChennai = lazy(() =>
   }))
 );
 
+const LocalSeoChennai = lazy(() => import("./pages/seo/LocalSeoChennai.tsx"));
+
 /*
 |--------------------------------------------------------------------------
 | WEB DESIGN LOCATION PAGES
@@ -326,7 +328,7 @@ const PageLoader = () => (
 |--------------------------------------------------------------------------
 */
 
-const App = () => {
+export const AppRoutes = () => {
   return (
     <QueryClientProvider client={queryClient}>
       <TooltipProvider>
@@ -335,15 +337,13 @@ const App = () => {
         <Toaster />
         <Sonner />
 
-        <BrowserRouter>
+        {/* Scroll position management */}
+        <ScrollToTop />
 
-          {/* Scroll position management */}
-          <ScrollToTop />
+        {/* Lazy-loaded pages */}
+        <Suspense fallback={<PageLoader />}>
 
-          {/* Lazy-loaded pages */}
-          <Suspense fallback={<PageLoader />}>
-
-            <Routes>
+          <Routes>
 
               {/* =====================================================
                   CORE PAGES
@@ -360,15 +360,15 @@ const App = () => {
               />
 
               <Route
-                path="/portfolio"
+                path="/our-work"
                 element={<Portfolio />}
               />
 
               <Route
-                path="/our-work"
+                path="/portfolio"
                 element={
                   <Navigate
-                    to="/portfolio"
+                    to="/our-work"
                     replace
                   />
                 }
@@ -386,6 +386,16 @@ const App = () => {
               <Route
                 path="/blog"
                 element={<BlogPost />}
+              />
+
+              <Route
+                path="/blog/custom-website-vs-wordpress-which-is-right"
+                element={
+                  <Navigate
+                    to="/blog/custom-website-vs-wordpress"
+                    replace
+                  />
+                }
               />
 
               <Route
@@ -447,6 +457,11 @@ const App = () => {
               <Route
                 path="/seo-services-chennai"
                 element={<SeoServicesChennai />}
+              />
+
+              <Route
+                path="/local-seo-services-chennai"
+                element={<LocalSeoChennai />}
               />
 
               <Route
@@ -636,13 +651,18 @@ const App = () => {
 
           </Suspense>
 
-          {/* Cookie consent */}
-          <CookieConsent />
+        {/* Cookie consent */}
+        <CookieConsent />
 
-        </BrowserRouter>
       </TooltipProvider>
     </QueryClientProvider>
   );
 };
+
+const App = () => (
+  <BrowserRouter>
+    <AppRoutes />
+  </BrowserRouter>
+);
 
 export default App;

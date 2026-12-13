@@ -463,7 +463,7 @@ function RelatedServices({ category }: { category: string }) {
     SEO: [
       { label: "SEO services in Chennai", href: "/seo-services-chennai" },
       { label: "Digital marketing", href: "/services/digital-marketing-chennai" },
-      { label: "Our portfolio", href: "/portfolio" },
+      { label: "Our work", href: "/our-work" },
     ],
     "Web Development": [
       { label: "Web design Chennai", href: "/services/web-design-chennai" },
@@ -483,7 +483,7 @@ function RelatedServices({ category }: { category: string }) {
   };
   const services = map[category] || [
     { label: "Our services", href: "/services" },
-    { label: "Portfolio", href: "/portfolio" },
+    { label: "Our Work", href: "/our-work" },
     { label: "Contact us", href: "/contact" },
   ];
   return (
@@ -563,24 +563,39 @@ function BlogDirectory() {
     })),
   };
 
+  const blogBreadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: `${ORIGIN}/` },
+      { "@type": "ListItem", position: 2, name: "Blog", item: `${ORIGIN}/blog` },
+    ],
+  };
+
   return (
     <main className="bg-background text-foreground min-h-screen selection:bg-gold-bright/30 selection:text-foreground antialiased">
       <Helmet>
-        <title>Blog — SEO, Web, WhatsApp & AI Insights for Indian SMBs | SmartPixel</title>
-        <meta name="description" content="Practical, consultant-grade playbooks on SEO, web design, WhatsApp automation and AI adoption — written for Indian small businesses." />
+        <title>Blog — Web, SEO &amp; Growth Playbooks | SmartPixel</title>
+        <meta name="description" content="Practical playbooks on SEO, web design, ecommerce, and WhatsApp automation for Chennai and Indian small businesses." />
         <link rel="canonical" href={`${ORIGIN}/blog`} />
-        <meta property="og:title" content="SmartPixel Blog — SEO, Web & Automation for Indian SMBs" />
-        <meta property="og:description" content="Long-form playbooks on SEO, web performance, WhatsApp automation and AI." />
+        <meta property="og:title" content="Blog — Web, SEO & Growth Playbooks | SmartPixel" />
+        <meta property="og:description" content="Practical playbooks on SEO, web design, ecommerce, and WhatsApp automation for Chennai and Indian small businesses." />
         <meta property="og:url" content={`${ORIGIN}/blog`} />
         <meta property="og:type" content="website" />
         <meta name="twitter:card" content="summary_large_image" />
         <script type="application/ld+json">{JSON.stringify(blogSchema)}</script>
+        <script type="application/ld+json">{JSON.stringify(blogBreadcrumbSchema)}</script>
       </Helmet>
 
       <Nav />
       <div className="pt-24" />
 
       <section className="px-5 sm:px-10 lg:px-24 py-16 w-full space-y-10">
+        <nav aria-label="Breadcrumb" className="text-xs uppercase tracking-[0.25em] text-muted-foreground">
+          <Link to="/" className="hover:text-accent font-semibold transition-colors">Home</Link>
+          <span className="mx-2 text-accent">/</span>
+          <span className="text-foreground/70 font-medium">Blog</span>
+        </nav>
         <div className="space-y-4 max-w-2xl border-b border-border/60 pb-8">
           <span className="text-xs uppercase tracking-widest text-accent font-bold bg-accent/10 px-3 py-1 rounded-full inline-block">
             SmartPixel Insights
@@ -680,23 +695,35 @@ export default function BlogPost() {
   const canonical = `${ORIGIN}/blog/${post.slug}`;
   const headings = post.body.filter((b): b is Extract<Block, { type: "h2" }> => b.type === "h2").map((h) => ({ id: h.id, text: h.text }));
   const faqSchema = buildFaqSchema(post);
+  const seoTitle = post.metaTitle
+    ? post.metaTitle
+    : `${post.title} | SmartPixel`.length <= 60
+      ? `${post.title} | SmartPixel`
+      : post.title.length <= 60
+        ? post.title
+        : `${post.title.slice(0, 57).trimEnd()}...`;
+  const seoDescription = post.metaDescription
+    ? post.metaDescription
+    : post.excerpt.length <= 155
+      ? post.excerpt
+      : `${post.excerpt.slice(0, 152).trimEnd()}...`;
 
   return (
     <main className="bg-background text-foreground min-h-screen selection:bg-gold-bright/30 selection:text-foreground antialiased">
       <Helmet>
-        <title>{`${post.title} | SmartPixel`}</title>
-        <meta name="description" content={post.excerpt} />
+        <title>{seoTitle}</title>
+        <meta name="description" content={seoDescription} />
         <link rel="canonical" href={canonical} />
-        <meta property="og:title" content={post.title} />
-        <meta property="og:description" content={post.excerpt} />
+        <meta property="og:title" content={seoTitle} />
+        <meta property="og:description" content={seoDescription} />
         <meta property="og:url" content={canonical} />
         <meta property="og:type" content="article" />
         <meta property="article:published_time" content={post.datePublishedIso} />
         <meta property="article:author" content={post.author || AUTHOR_NAME} />
         <meta property="article:section" content={post.category} />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content={post.title} />
-        <meta name="twitter:description" content={post.excerpt} />
+        <meta name="twitter:title" content={seoTitle} />
+        <meta name="twitter:description" content={seoDescription} />
         <script type="application/ld+json">{JSON.stringify(buildArticleSchema(post))}</script>
         <script type="application/ld+json">{JSON.stringify(buildBreadcrumbSchema(post))}</script>
         {faqSchema && <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>}

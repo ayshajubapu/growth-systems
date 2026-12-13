@@ -1,4 +1,5 @@
 import { Helmet } from "react-helmet-async";
+import { Link } from "react-router-dom";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import WeightedHeading from "@/components/WeightedHeading";
@@ -9,9 +10,25 @@ const Terms = () => (
       <title>Terms of Service | SmartPixel Chennai</title>
       <meta name="description" content="Terms of service for engaging SmartPixel for website, app, ecommerce and SEO services in Chennai." />
       <link rel="canonical" href="https://smartpixel.in/terms" />
+      <meta name="robots" content="index, follow" />
+      <script type="application/ld+json">
+        {JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          itemListElement: [
+            { "@type": "ListItem", position: 1, name: "Home", item: "https://smartpixel.in/" },
+            { "@type": "ListItem", position: 2, name: "Terms of Service", item: "https://smartpixel.in/terms" },
+          ],
+        })}
+      </script>
     </Helmet>
     <Nav />
     <article className="pt-32 pb-20 px-5 sm:px-10 lg:px-20 max-w-[900px] mx-auto">
+      <nav aria-label="Breadcrumb" className="text-xs uppercase tracking-[0.25em] text-muted-foreground mb-6">
+        <Link to="/" className="hover:text-accent font-semibold transition-colors">Home</Link>
+        <span className="mx-2 text-accent">/</span>
+        <span className="text-foreground/70 font-medium">Terms of Service</span>
+      </nav>
       <WeightedHeading text="Terms of Service" className="text-4xl sm:text-5xl mb-8" />
       <div className="space-y-6 text-muted-foreground leading-relaxed">
         <p>By engaging SmartPixel for any services, you agree to the terms below.</p>

@@ -12,6 +12,9 @@ type Props = {
   nearby?: NearbyArea[];
   landmark?: string;
   localNote?: string;
+  extraParagraphs?: string[];
+  caseStudy?: { label: string; href: string; summary: string };
+  title?: string;
   metaDescription?: string;
   headline?: string;
   faqs?: FaqItem[];
@@ -323,26 +326,36 @@ const LocationPage = ({
   nearby,
   landmark,
   localNote,
+  extraParagraphs = [],
+  caseStudy,
+  title,
   metaDescription,
   headline,
   faqs,
 }: Props) => {
-  const areaData = getAreaData(slug, area);
+  const isSeo = slug.startsWith("seo-services-");
+  const areaSlug = isSeo ? slug.replace(/^seo-services-/, "") : slug;
+  const areaData = getAreaData(areaSlug, area);
 
   const finalLandmark = landmark ?? areaData.landmark;
   const finalLocalNote = localNote ?? areaData.localNote;
   const finalMetaDescription =
     metaDescription ?? areaData.metaDescription;
   const finalHeadline = headline ?? areaData.headline;
+  const finalTitle = title ?? `${finalHeadline} | SmartPixel`;
   const finalFaqs =
     faqs && faqs.length > 0 ? faqs : areaData.faqs;
 
-  const url = `https://smartpixel.in/web-design-${slug}`;
+  const fullSlug = isSeo ? slug : `web-design-${slug}`;
+  const url = `https://smartpixel.in/${fullSlug}`;
+  const parentService = isSeo
+    ? { name: "SEO Services Chennai", href: "/seo-services-chennai" }
+    : { name: "Web Design Chennai", href: "/services/web-design-chennai" };
 
   const defaultAreas = nearby ?? nearbyDefault;
 
   const adjacentAreas = defaultAreas
-    .filter((item) => item.slug !== slug)
+    .filter((item) => item.slug !== areaSlug)
     .slice(0, 4);
 
   /*
@@ -370,7 +383,7 @@ const LocationPage = ({
     "@type": "WebPage",
     "@id": `${url}#webpage`,
     url,
-    name: `${finalHeadline} | SmartPixel`,
+    name: finalTitle,
     description: finalMetaDescription,
     isPartOf: {
       "@type": "WebSite",
@@ -386,35 +399,9 @@ const LocationPage = ({
     },
   };
 
-  const breadcrumbSchema = {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "@id": `${url}#breadcrumb`,
-    itemListElement: [
-      {
-        "@type": "ListItem",
-        position: 1,
-        name: "Home",
-        item: "https://smartpixel.in/",
-      },
-      {
-        "@type": "ListItem",
-        position: 2,
-        name: "Web Design",
-        item: "https://smartpixel.in/services/web-design-chennai",
-      },
-      {
-        "@type": "ListItem",
-        position: 3,
-        name: finalHeadline,
-        item: url,
-      },
-    ],
-  };
-
   return (
     <SeoPageLayout
-      title={`${finalHeadline} | SmartPixel`}
+      title={finalTitle}
       description={finalMetaDescription}
       canonical={url}
       h1={finalHeadline}
@@ -424,8 +411,8 @@ const LocationPage = ({
           url: "https://smartpixel.in/",
         },
         {
-          name: "Web Design",
-          url: "https://smartpixel.in/services/web-design-chennai",
+          name: parentService.name,
+          url: `https://smartpixel.in${parentService.href}`,
         },
         {
           name: finalHeadline,
@@ -435,7 +422,6 @@ const LocationPage = ({
       schema={[
         localBusinessSchema,
         webpageSchema,
-        breadcrumbSchema,
       ]}
       ctaText={`Get a Free Quote for Your ${area} Business →`}
       intro={
@@ -488,6 +474,42 @@ const LocationPage = ({
               <p className="leading-relaxed text-muted-foreground">
                 {finalLocalNote}
               </p>
+
+              {extraParagraphs.map((para, idx) => (
+                <p key={idx} className="leading-relaxed text-muted-foreground mt-4">
+                  {para}
+                </p>
+              ))}
+
+              {caseStudy && (
+                <div className="mt-6 rounded-xl border border-border bg-surface/40 p-5">
+                  <p className="text-sm text-muted-foreground leading-relaxed">
+                    {caseStudy.summary}{" "}
+                    <Link to={caseStudy.href} className="text-accent underline font-medium hover:text-accent/80">
+                      {caseStudy.label} →
+                    </Link>
+                  </p>
+                </div>
+              )}
+
+              {!isSeo && (
+                <p className="leading-relaxed text-muted-foreground mt-4">
+                  Get found on Google Maps too:{" "}
+                  <Link
+                    to={
+                      ["chrompet", "pallavaram", "tambaram"].includes(areaSlug)
+                        ? `/seo-services-${areaSlug}`
+                        : "/local-seo-services-chennai"
+                    }
+                    className="text-accent underline font-medium hover:text-accent/80"
+                  >
+                    {["chrompet", "pallavaram", "tambaram"].includes(areaSlug)
+                      ? `Local SEO services in ${area}`
+                      : "Local SEO services in Chennai"}
+                  </Link>
+                  .
+                </p>
+              )}
 
               <p className="leading-relaxed text-muted-foreground mt-4">
                 SmartPixel is based in Chrompet, Chennai and works with
@@ -622,10 +644,10 @@ const LocationPage = ({
               {adjacentAreas.map((item) => (
                 <Link
                   key={item.slug}
-                  to={`/web-design-${item.slug}`}
+                  to={isSeo ? `/seo-services-${item.slug}` : `/web-design-${item.slug}`}
                   className="text-xs px-3.5 py-1.5 rounded-full border border-border bg-surface/40 hover:border-accent/60 hover:text-accent transition-all duration-200"
                 >
-                  Web design in {item.name}
+                  {isSeo ? `SEO services in ${item.name}` : `Web design in ${item.name}`}
                 </Link>
               ))}
             </div>
@@ -650,8 +672,8 @@ const LocationPage = ({
           href: "/whatsapp-automation-chennai",
         },
         {
-          label: "Portfolio",
-          href: "/portfolio",
+          label: "Our Work",
+          href: "/our-work",
         },
         {
           label: "Contact SmartPixel",

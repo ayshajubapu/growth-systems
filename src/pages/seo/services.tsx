@@ -1,5 +1,7 @@
 import { Link } from "react-router-dom";
 import ServicePage from "./ServicePage";
+import { buildWhatsAppUrl, getMonthlySeoCtaLabel } from "@/config/seo";
+import { trackEvent } from "@/lib/tracking";
 
 const A = ({
   to,
@@ -39,17 +41,49 @@ export const SeoServicesChennai = () => (
     slug="seo-services-chennai"
     crumbName="SEO Services Chennai"
     serviceName="SEO Services"
-    title="SEO Services in Chennai — Local, Technical & Content SEO | SmartPixel"
-    description="SEO services in Chennai covering technical SEO, local SEO, on-page optimisation, content strategy and Google Business Profile optimisation. Transparent work with no ranking guarantees."
-    h1="SEO Services in Chennai"
+    title="SEO Agency in Chennai | Local SEO & AEO | Smart Pixel"
+    description="SEO agency in Chennai for technical, on-page, local SEO & AEO. Serving Chrompet, Pallavaram, Tambaram, T Nagar & Pammal. Request a free SEO audit."
+    h1="SEO Agency in Chennai for Organic Growth & Lead Generation"
     intro={
-      <>
-        We provide SEO services for Chennai businesses that want stronger
-        organic visibility, more relevant search traffic and more enquiries
-        from Google. Our work covers technical SEO, local SEO, on-page
-        optimisation, content and Google Business Profile optimisation —
-        without ranking guarantees or vague monthly reports.
-      </>
+      <div className="space-y-4">
+        <p>
+          <strong>Smart Pixel is an SEO agency in Chennai</strong> helping local
+          businesses, clinics, ecommerce stores, and B2B firms earn qualified
+          organic enquiries from Google. We handle technical SEO, on-page
+          architecture, content strategy, AEO/GEO, and{" "}
+          <A to="/local-seo-services-chennai">local SEO services in Chennai</A>{" "}
+          — with transparent Search Console reporting and no guaranteed-ranking
+          claims.
+        </p>
+        <div className="flex flex-wrap gap-3 pt-1">
+          <Link
+            to="/contact"
+            onClick={() =>
+              trackEvent("audit_request", {
+                page: "/seo-services-chennai",
+                service: "SEO Services Chennai",
+              })
+            }
+            className="inline-flex items-center px-5 py-2.5 rounded-lg bg-accent text-accent-foreground font-semibold text-sm hover:opacity-90 transition-opacity"
+          >
+            Request a Free SEO Audit
+          </Link>
+          <a
+            href={buildWhatsAppUrl("SEO Services", "Chennai")}
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={() =>
+              trackEvent("whatsapp_click", {
+                page: "/seo-services-chennai",
+                service: "SEO Services Chennai",
+              })
+            }
+            className="inline-flex items-center px-5 py-2.5 rounded-lg border border-border text-foreground font-semibold text-sm hover:border-accent hover:text-accent transition-colors"
+          >
+            WhatsApp Our SEO Team
+          </a>
+        </div>
+      </div>
     }
     what={[
       "Local SEO and Google Business Profile optimisation",
@@ -307,8 +341,8 @@ export const SeoServicesChennai = () => (
               how to tell if your SEO agency is actually doing anything
             </A>
             . For budgeting, read{" "}
-            <A to="/blog/seo-cost-chennai">
-              what SEO actually costs in Chennai
+            <A to="/blog/how-much-does-seo-cost-in-india">
+              what SEO actually costs in India
             </A>{" "}
             and{" "}
             <A to="/blog/technical-vs-onpage-vs-local-seo">
@@ -326,8 +360,89 @@ export const SeoServicesChennai = () => (
           </p>
         ),
       },
+      {
+        h2: "Areas Served Across Chennai (Including T Nagar & Pammal)",
+        body: (
+          <div className="space-y-3">
+            <p className="leading-relaxed">
+              From our studio in Chrompet, we support businesses across South
+              and Central Chennai. We maintain dedicated local SEO pages for{" "}
+              <A to="/seo-services-chrompet">Chrompet</A>,{" "}
+              <A to="/seo-services-pallavaram">Pallavaram</A>, and{" "}
+              <A to="/seo-services-tambaram">Tambaram</A>, alongside our{" "}
+              <A to="/local-seo-services-chennai">
+                Chennai Local SEO &amp; Google Maps hub
+              </A>
+              .
+            </p>
+            <p className="leading-relaxed">
+              We also provide local SEO services in T Nagar for jewellery,
+              boutique, and retail showrooms, as well as SEO in Pammal and
+              surrounding GST Road neighbourhoods where clinics and local
+              service businesses rely on high-intent Google searches.
+            </p>
+          </div>
+        ),
+      },
+
+      {
+        h2: "SEO vs AEO vs GEO: Quick Answers",
+        body: (
+          <div className="space-y-3 text-sm leading-relaxed">
+            <p>
+              <strong>What does an SEO agency do?</strong> An SEO agency fixes
+              technical crawl and indexing issues, structures service and local
+              pages around real buyer queries, improves internal linking and
+              structured data, and measures organic clicks and enquiries in
+              Google Search Console.
+            </p>
+            <p>
+              <strong>SEO vs AEO vs GEO:</strong> SEO helps pages rank in
+              standard Google results; AEO (Answer Engine Optimization)
+              structures concise, direct answers and FAQ schema for featured
+              snippets and voice queries; GEO (Generative Engine Optimization)
+              ensures clear, verifiable entity and service facts for AI-assisted
+              search tools.
+            </p>
+            <p>
+              <strong>Does Smart Pixel offer monthly SEO?</strong> Yes. Monthly
+              retainers cover ongoing technical maintenance, content updates,
+              local profile management, and transparent reporting.{" "}
+              <strong>Packages:</strong> {getMonthlySeoCtaLabel()}.{" "}
+              <Link
+                to="/contact"
+                onClick={() =>
+                  trackEvent("package_enquiry", {
+                    page: "/seo-services-chennai",
+                    service: "SEO Services Chennai",
+                  })
+                }
+                className="text-accent underline font-medium"
+              >
+                Get a custom proposal →
+              </Link>
+            </p>
+          </div>
+        ),
+      },
     ]}
     extraLinks={[
+      {
+        label: "Local SEO Services in Chennai (Google Maps)",
+        href: "/local-seo-services-chennai",
+      },
+      {
+        label: "SEO Services in Chrompet",
+        href: "/seo-services-chrompet",
+      },
+      {
+        label: "SEO Services in Pallavaram",
+        href: "/seo-services-pallavaram",
+      },
+      {
+        label: "SEO Services in Tambaram",
+        href: "/seo-services-tambaram",
+      },
       {
         label: "VJ Real Estate — SEO-first build",
         href: "/case-studies/vj-real-estate",
@@ -357,8 +472,8 @@ export const SeoServicesChennai = () => (
         href: "/blog/how-to-read-google-search-console-report",
       },
       {
-        label: "What SEO actually costs in Chennai",
-        href: "/blog/seo-cost-chennai",
+        label: "How much does SEO cost in India?",
+        href: "/blog/how-much-does-seo-cost-in-india",
       },
       {
         label: "Technical vs on-page vs local SEO",
@@ -385,8 +500,8 @@ export const EcommerceChennai = () => (
     slug="ecommerce-website-chennai"
     crumbName="Ecommerce Website Chennai"
     serviceName="Ecommerce Website Development"
-    title="Ecommerce Website Development in Chennai | Shopify, WooCommerce | SmartPixel"
-    description="Build an ecommerce website in Chennai with payment gateway, GST invoicing and inventory. Shopify and WooCommerce experts based in Chrompet."
+    title="Ecommerce Website Development in Chennai | SmartPixel"
+    description="Ecommerce website development in Chennai with Razorpay/UPI, GST invoicing & inventory. Shopify, WooCommerce & custom stores from Chrompet."
     h1="Ecommerce Website Development in Chennai"
     intro={
       <>
@@ -488,8 +603,89 @@ export const EcommerceChennai = () => (
           </p>
         ),
       },
+      {
+        h2: "Areas Served Across Chennai (Including T Nagar & Pammal)",
+        body: (
+          <div className="space-y-3">
+            <p className="leading-relaxed">
+              From our studio in Chrompet, we support businesses across South
+              and Central Chennai. We maintain dedicated local SEO pages for{" "}
+              <A to="/seo-services-chrompet">Chrompet</A>,{" "}
+              <A to="/seo-services-pallavaram">Pallavaram</A>, and{" "}
+              <A to="/seo-services-tambaram">Tambaram</A>, alongside our{" "}
+              <A to="/local-seo-services-chennai">
+                Chennai Local SEO &amp; Google Maps hub
+              </A>
+              .
+            </p>
+            <p className="leading-relaxed">
+              We also provide local SEO services in T Nagar for jewellery,
+              boutique, and retail showrooms, as well as SEO in Pammal and
+              surrounding GST Road neighbourhoods where clinics and local
+              service businesses rely on high-intent Google searches.
+            </p>
+          </div>
+        ),
+      },
+
+      {
+        h2: "SEO vs AEO vs GEO: Quick Answers",
+        body: (
+          <div className="space-y-3 text-sm leading-relaxed">
+            <p>
+              <strong>What does an SEO agency do?</strong> An SEO agency fixes
+              technical crawl and indexing issues, structures service and local
+              pages around real buyer queries, improves internal linking and
+              structured data, and measures organic clicks and enquiries in
+              Google Search Console.
+            </p>
+            <p>
+              <strong>SEO vs AEO vs GEO:</strong> SEO helps pages rank in
+              standard Google results; AEO (Answer Engine Optimization)
+              structures concise, direct answers and FAQ schema for featured
+              snippets and voice queries; GEO (Generative Engine Optimization)
+              ensures clear, verifiable entity and service facts for AI-assisted
+              search tools.
+            </p>
+            <p>
+              <strong>Does Smart Pixel offer monthly SEO?</strong> Yes. Monthly
+              retainers cover ongoing technical maintenance, content updates,
+              local profile management, and transparent reporting.{" "}
+              <strong>Packages:</strong> {getMonthlySeoCtaLabel()}.{" "}
+              <Link
+                to="/contact"
+                onClick={() =>
+                  trackEvent("package_enquiry", {
+                    page: "/seo-services-chennai",
+                    service: "SEO Services Chennai",
+                  })
+                }
+                className="text-accent underline font-medium"
+              >
+                Get a custom proposal →
+              </Link>
+            </p>
+          </div>
+        ),
+      },
     ]}
     extraLinks={[
+      {
+        label: "Local SEO Services in Chennai (Google Maps)",
+        href: "/local-seo-services-chennai",
+      },
+      {
+        label: "SEO Services in Chrompet",
+        href: "/seo-services-chrompet",
+      },
+      {
+        label: "SEO Services in Pallavaram",
+        href: "/seo-services-pallavaram",
+      },
+      {
+        label: "SEO Services in Tambaram",
+        href: "/seo-services-tambaram",
+      },
       {
         label: "Shopify vs WooCommerce — the real decision factors",
         href: "/blog/shopify-vs-woocommerce-chennai",
@@ -539,8 +735,8 @@ export const WhatsappAutomationChennai = () => (
     slug="whatsapp-automation-chennai"
     crumbName="WhatsApp Automation Chennai"
     serviceName="WhatsApp Automation"
-    title="WhatsApp Automation in Chennai | Chatbots & Lead Capture | SmartPixel"
-    description="WhatsApp automation for Chennai businesses — chatbots, auto-replies, booking flows and lead nurturing on the official WhatsApp Business API."
+    title="WhatsApp Automation Chennai — API & Chatbots | SmartPixel"
+    description="WhatsApp automation in Chennai on the official Cloud API. Lead capture, booking flows, order alerts & 24-hour support bots for businesses."
     h1="WhatsApp Automation for Chennai Businesses"
     intro={
       <>
@@ -614,29 +810,124 @@ export const WhatsappAutomationChennai = () => (
       },
 
       {
-        h2: "What it costs and where leads come from",
+        h2: "What it costs, timelines, and where leads come from",
         body: (
-          <p className="leading-relaxed">
-            For budgeting, read{" "}
-            <A to="/blog/whatsapp-automation-cost-chennai">
-              what WhatsApp automation actually costs for a Chennai business
-            </A>
-            . If you're running or planning ads,{" "}
-            <A to="/blog/click-to-whatsapp-ads-explained">
-              click-to-WhatsApp ads explained
-            </A>{" "}
-            walks through how ad clicks turn into WhatsApp chats and why
-            that funnel needs the API rather than the standard app. This
-            pairs with our{" "}
-            <A to="/services/digital-marketing-chennai">
-              digital marketing services
-            </A>
-            .
-          </p>
+          <div className="space-y-4 leading-relaxed">
+            <p>
+              A standard WhatsApp Cloud API setup—covering Meta business
+              verification, number onboarding, welcome menu, lead-capture
+              questions, and CRM or Google Sheets sync—typically takes{" "}
+              <strong className="text-foreground/80">5 to 10 working days</strong>.
+              More complex flows with Razorpay payment links, automated order
+              tracking, or appointment calendar syncing take 2 to 3 weeks.
+            </p>
+            <p>
+              For budgeting, read{" "}
+              <A to="/blog/whatsapp-automation-cost-chennai">
+                what WhatsApp automation actually costs for a Chennai business
+              </A>
+              . If you are deciding between the free app and the API, compare
+              both in{" "}
+              <A to="/blog/whatsapp-business-vs-cloud-api">
+                WhatsApp Business vs Cloud API
+              </A>{" "}
+              and see how teams reclaim manual admin time in{" "}
+              <A to="/blog/whatsapp-automation-save-20-hours-per-week">
+                how businesses save 20+ hours every week using WhatsApp
+                automation
+              </A>
+              . This pairs directly with our{" "}
+              <A to="/services/digital-marketing-chennai">
+                digital marketing services
+              </A>{" "}
+              for Meta Click-to-WhatsApp lead generation ads.
+            </p>
+          </div>
+        ),
+      },
+      {
+        h2: "Areas Served Across Chennai (Including T Nagar & Pammal)",
+        body: (
+          <div className="space-y-3">
+            <p className="leading-relaxed">
+              From our studio in Chrompet, we support businesses across South
+              and Central Chennai. We maintain dedicated local SEO pages for{" "}
+              <A to="/seo-services-chrompet">Chrompet</A>,{" "}
+              <A to="/seo-services-pallavaram">Pallavaram</A>, and{" "}
+              <A to="/seo-services-tambaram">Tambaram</A>, alongside our{" "}
+              <A to="/local-seo-services-chennai">
+                Chennai Local SEO &amp; Google Maps hub
+              </A>
+              .
+            </p>
+            <p className="leading-relaxed">
+              We also provide local SEO services in T Nagar for jewellery,
+              boutique, and retail showrooms, as well as SEO in Pammal and
+              surrounding GST Road neighbourhoods where clinics and local
+              service businesses rely on high-intent Google searches.
+            </p>
+          </div>
+        ),
+      },
+
+      {
+        h2: "SEO vs AEO vs GEO: Quick Answers",
+        body: (
+          <div className="space-y-3 text-sm leading-relaxed">
+            <p>
+              <strong>What does an SEO agency do?</strong> An SEO agency fixes
+              technical crawl and indexing issues, structures service and local
+              pages around real buyer queries, improves internal linking and
+              structured data, and measures organic clicks and enquiries in
+              Google Search Console.
+            </p>
+            <p>
+              <strong>SEO vs AEO vs GEO:</strong> SEO helps pages rank in
+              standard Google results; AEO (Answer Engine Optimization)
+              structures concise, direct answers and FAQ schema for featured
+              snippets and voice queries; GEO (Generative Engine Optimization)
+              ensures clear, verifiable entity and service facts for AI-assisted
+              search tools.
+            </p>
+            <p>
+              <strong>Does Smart Pixel offer monthly SEO?</strong> Yes. Monthly
+              retainers cover ongoing technical maintenance, content updates,
+              local profile management, and transparent reporting.{" "}
+              <strong>Packages:</strong> {getMonthlySeoCtaLabel()}.{" "}
+              <Link
+                to="/contact"
+                onClick={() =>
+                  trackEvent("package_enquiry", {
+                    page: "/seo-services-chennai",
+                    service: "SEO Services Chennai",
+                  })
+                }
+                className="text-accent underline font-medium"
+              >
+                Get a custom proposal →
+              </Link>
+            </p>
+          </div>
         ),
       },
     ]}
     extraLinks={[
+      {
+        label: "Local SEO Services in Chennai (Google Maps)",
+        href: "/local-seo-services-chennai",
+      },
+      {
+        label: "SEO Services in Chrompet",
+        href: "/seo-services-chrompet",
+      },
+      {
+        label: "SEO Services in Pallavaram",
+        href: "/seo-services-pallavaram",
+      },
+      {
+        label: "SEO Services in Tambaram",
+        href: "/seo-services-tambaram",
+      },
       {
         label: "When a Chennai business actually needs WhatsApp automation",
         href: "/blog/whatsapp-app-vs-api-chennai",
@@ -670,8 +961,8 @@ export const WebDesignChennai = () => (
     slug="services/web-design-chennai"
     crumbName="Web Design Chennai"
     serviceName="Web Design"
-    title="Web Design & Development Company in Chennai | SmartPixel"
-    description="Web design and development company in Chennai building mobile-first business, custom and e-commerce websites — SEO-ready at launch. Based in Chrompet."
+    title="Web Design Company in Chennai — Custom Sites | SmartPixel"
+    description="Web design company in Chennai building mobile-first business, custom & ecommerce websites — SEO-ready at launch. Based in Chrompet."
     h1="Web Design & Development Company in Chennai"
     intro={
       <>
@@ -926,7 +1217,7 @@ export const WebDesignChennai = () => (
               how to brief a web design agency
             </A>{" "}
             and{" "}
-            <A to="/blog/website-cost-chennai-page-count">
+            <A to="/blog/how-much-does-a-website-cost-in-chennai">
               what page count and features actually add to the cost
             </A>
             .
@@ -939,7 +1230,7 @@ export const WebDesignChennai = () => (
         body: (
           <p className="leading-relaxed">
             If a new site isn't performing, read{" "}
-            <A to="/blog/website-not-generating-enquiries">
+            <A to="/blog/why-most-business-websites-never-generate-leads">
               why your new website isn't generating enquiries
             </A>{" "}
             and{" "}
@@ -954,8 +1245,89 @@ export const WebDesignChennai = () => (
           </p>
         ),
       },
+      {
+        h2: "Areas Served Across Chennai (Including T Nagar & Pammal)",
+        body: (
+          <div className="space-y-3">
+            <p className="leading-relaxed">
+              From our studio in Chrompet, we support businesses across South
+              and Central Chennai. We maintain dedicated local SEO pages for{" "}
+              <A to="/seo-services-chrompet">Chrompet</A>,{" "}
+              <A to="/seo-services-pallavaram">Pallavaram</A>, and{" "}
+              <A to="/seo-services-tambaram">Tambaram</A>, alongside our{" "}
+              <A to="/local-seo-services-chennai">
+                Chennai Local SEO &amp; Google Maps hub
+              </A>
+              .
+            </p>
+            <p className="leading-relaxed">
+              We also provide local SEO services in T Nagar for jewellery,
+              boutique, and retail showrooms, as well as SEO in Pammal and
+              surrounding GST Road neighbourhoods where clinics and local
+              service businesses rely on high-intent Google searches.
+            </p>
+          </div>
+        ),
+      },
+
+      {
+        h2: "SEO vs AEO vs GEO: Quick Answers",
+        body: (
+          <div className="space-y-3 text-sm leading-relaxed">
+            <p>
+              <strong>What does an SEO agency do?</strong> An SEO agency fixes
+              technical crawl and indexing issues, structures service and local
+              pages around real buyer queries, improves internal linking and
+              structured data, and measures organic clicks and enquiries in
+              Google Search Console.
+            </p>
+            <p>
+              <strong>SEO vs AEO vs GEO:</strong> SEO helps pages rank in
+              standard Google results; AEO (Answer Engine Optimization)
+              structures concise, direct answers and FAQ schema for featured
+              snippets and voice queries; GEO (Generative Engine Optimization)
+              ensures clear, verifiable entity and service facts for AI-assisted
+              search tools.
+            </p>
+            <p>
+              <strong>Does Smart Pixel offer monthly SEO?</strong> Yes. Monthly
+              retainers cover ongoing technical maintenance, content updates,
+              local profile management, and transparent reporting.{" "}
+              <strong>Packages:</strong> {getMonthlySeoCtaLabel()}.{" "}
+              <Link
+                to="/contact"
+                onClick={() =>
+                  trackEvent("package_enquiry", {
+                    page: "/seo-services-chennai",
+                    service: "SEO Services Chennai",
+                  })
+                }
+                className="text-accent underline font-medium"
+              >
+                Get a custom proposal →
+              </Link>
+            </p>
+          </div>
+        ),
+      },
     ]}
     extraLinks={[
+      {
+        label: "Local SEO Services in Chennai (Google Maps)",
+        href: "/local-seo-services-chennai",
+      },
+      {
+        label: "SEO Services in Chrompet",
+        href: "/seo-services-chrompet",
+      },
+      {
+        label: "SEO Services in Pallavaram",
+        href: "/seo-services-pallavaram",
+      },
+      {
+        label: "SEO Services in Tambaram",
+        href: "/seo-services-tambaram",
+      },
       {
         label: "VJ Real Estate case study",
         href: "/case-studies/vj-real-estate",
@@ -982,7 +1354,7 @@ export const WebDesignChennai = () => (
       },
       {
         label: "Why your new website isn't generating enquiries",
-        href: "/blog/website-not-generating-enquiries",
+        href: "/blog/why-most-business-websites-never-generate-leads",
       },
       {
         label: "How to redesign without losing your Google rankings",
@@ -990,7 +1362,7 @@ export const WebDesignChennai = () => (
       },
       {
         label: "Website cost in Chennai by page count",
-        href: "/blog/website-cost-chennai-page-count",
+        href: "/blog/how-much-does-a-website-cost-in-chennai",
       },
       {
         label: "Is my website actually mobile-friendly?",
@@ -1017,8 +1389,8 @@ export const WebAppDevelopment = () => (
     slug="services/web-app-development"
     crumbName="Web App Development"
     serviceName="Web App Development"
-    title="Web App Development in Chennai | SaaS, Dashboards, Portals | SmartPixel"
-    description="Custom web app development in Chennai — SaaS products, dashboards, internal tools and customer portals. React, Node, Postgres."
+    title="Web App Development Chennai — SaaS & Portals | SmartPixel"
+    description="Custom web app development in Chennai — SaaS products, internal dashboards & booking portals built with React, Node.js, and Postgres."
     h1="Web App Development in Chennai"
     intro={
       <>
@@ -1064,103 +1436,173 @@ export const WebAppDevelopment = () => (
     ]}
     extraSections={[
       {
-        h2: "Deciding what to build",
+        h2: "Deciding what to build & typical timelines",
+        body: (
+          <div className="space-y-4 leading-relaxed">
+            <p>
+              Before writing code, we map user roles, database entities, and
+              third-party integrations so you do not overbuild an initial
+              release. If you are deciding between a browser-based web app and a
+              native mobile app, compare both on our{" "}
+              <A to="/services/mobile-app-development">
+                mobile app development Chennai
+              </A>{" "}
+              page. If you are comparing off-the-shelf builders against custom
+              engineering, see{" "}
+              <A to="/blog/website-builder-vs-custom-coded">
+                website builder vs custom-coded systems
+              </A>
+              .
+            </p>
+            <p>
+              <strong className="text-foreground/80">Typical timelines:</strong>{" "}
+              A focused internal dashboard, booking portal, or client MVP
+              usually takes <strong className="text-foreground/80">3 to 5 weeks</strong>{" "}
+              from wireframes to production deployment. Multi-tenant SaaS
+              platforms with billing, role-based access control, and external
+              APIs typically take 6 to 10 weeks, delivered in weekly testable
+              milestones.
+            </p>
+            <p>
+              Every web application includes authentication, responsive layouts,
+              automated backups, and clean API documentation. We also connect
+              your product site to{" "}
+              <A to="/seo-services-chennai">SEO services in Chennai</A> and{" "}
+              <A to="/whatsapp-automation-chennai">WhatsApp notifications</A>{" "}
+              where user alerts or lead routing are needed.
+            </p>
+          </div>
+        ),
+      },
+      {
+        h2: "Planning architecture, automation, and launch",
         body: (
           <p className="leading-relaxed">
-            Not sure what you actually need? Start with{" "}
-            <A to="/blog/web-app-vs-website">
-              web app vs website — what's actually different
+            If your operations still run on manual spreadsheets and chat threads,
+            explore{" "}
+            <A to="/blog/7-business-processes-you-should-automate-today">
+              7 business processes you should automate today
             </A>{" "}
             and{" "}
-            <A to="/blog/web-app-vs-mobile-app-first">
-              web app or mobile app — which should you build first
+            <A to="/blog/how-ai-is-transforming-small-businesses">
+              how AI and automation are transforming small businesses in India
             </A>
-            . If spreadsheets and WhatsApp are the current system, read{" "}
-            <A to="/blog/signs-outgrown-spreadsheets-whatsapp">
-              signs your business has outgrown spreadsheets and WhatsApp
+            . For front-end marketing pages that funnel users into your web app,
+            review{" "}
+            <A to="/blog/how-to-brief-a-web-design-agency">
+              how to brief a web design agency
             </A>{" "}
-            and{" "}
-            <A to="/blog/custom-web-app-vs-no-code">
-              custom web app vs no-code tools — when no-code is enough
-            </A>
-            .
+            or browse{" "}
+            <A to="/our-work">our recent client builds</A>.
           </p>
+        ),
+      },
+      {
+        h2: "Areas Served Across Chennai (Including T Nagar & Pammal)",
+        body: (
+          <div className="space-y-3">
+            <p className="leading-relaxed">
+              From our studio in Chrompet, we support businesses across South
+              and Central Chennai. We maintain dedicated local SEO pages for{" "}
+              <A to="/seo-services-chrompet">Chrompet</A>,{" "}
+              <A to="/seo-services-pallavaram">Pallavaram</A>, and{" "}
+              <A to="/seo-services-tambaram">Tambaram</A>, alongside our{" "}
+              <A to="/local-seo-services-chennai">
+                Chennai Local SEO &amp; Google Maps hub
+              </A>
+              .
+            </p>
+            <p className="leading-relaxed">
+              We also provide local SEO services in T Nagar for jewellery,
+              boutique, and retail showrooms, as well as SEO in Pammal and
+              surrounding GST Road neighbourhoods where clinics and local
+              service businesses rely on high-intent Google searches.
+            </p>
+          </div>
         ),
       },
 
       {
-        h2: "Scoping, cost and what happens after launch",
+        h2: "SEO vs AEO vs GEO: Quick Answers",
         body: (
-          <p className="leading-relaxed">
-            Before scoping, read{" "}
-            <A to="/blog/what-is-an-mvp-really">
-              what is an MVP, really
-            </A>{" "}
-            and{" "}
-            <A to="/blog/how-to-scope-mvp-without-overbuilding">
-              how to scope an MVP without overbuilding it
-            </A>
-            , and plan{" "}
-            <A to="/blog/user-roles-permissions-planning">
-              user roles and permissions before you build
-            </A>
-            . For budgeting, see{" "}
-            <A to="/blog/web-app-development-cost">
-              what drives web app development cost up or down
-            </A>{" "}
-            and{" "}
-            <A to="/blog/in-house-vs-agency-vs-freelancer-web-app">
-              in-house developer vs agency vs freelancer
-            </A>
-            . Once it's live,{" "}
-            <A to="/blog/after-mvp-launches-how-to-tell-if-working">
-              how to tell if your MVP is actually working
-            </A>{" "}
-            covers what to check next.
-          </p>
+          <div className="space-y-3 text-sm leading-relaxed">
+            <p>
+              <strong>What does an SEO agency do?</strong> An SEO agency fixes
+              technical crawl and indexing issues, structures service and local
+              pages around real buyer queries, improves internal linking and
+              structured data, and measures organic clicks and enquiries in
+              Google Search Console.
+            </p>
+            <p>
+              <strong>SEO vs AEO vs GEO:</strong> SEO helps pages rank in
+              standard Google results; AEO (Answer Engine Optimization)
+              structures concise, direct answers and FAQ schema for featured
+              snippets and voice queries; GEO (Generative Engine Optimization)
+              ensures clear, verifiable entity and service facts for AI-assisted
+              search tools.
+            </p>
+            <p>
+              <strong>Does Smart Pixel offer monthly SEO?</strong> Yes. Monthly
+              retainers cover ongoing technical maintenance, content updates,
+              local profile management, and transparent reporting.{" "}
+              <strong>Packages:</strong> {getMonthlySeoCtaLabel()}.{" "}
+              <Link
+                to="/contact"
+                onClick={() =>
+                  trackEvent("package_enquiry", {
+                    page: "/seo-services-chennai",
+                    service: "SEO Services Chennai",
+                  })
+                }
+                className="text-accent underline font-medium"
+              >
+                Get a custom proposal →
+              </Link>
+            </p>
+          </div>
         ),
       },
     ]}
     extraLinks={[
       {
-        label: "Web app vs website — what's actually different",
-        href: "/blog/web-app-vs-website",
+        label: "Local SEO Services in Chennai (Google Maps)",
+        href: "/local-seo-services-chennai",
       },
       {
-        label: "Web app or mobile app — which should you build first",
-        href: "/blog/web-app-vs-mobile-app-first",
+        label: "SEO Services in Chrompet",
+        href: "/seo-services-chrompet",
       },
       {
-        label: "Custom web app vs no-code tools",
-        href: "/blog/custom-web-app-vs-no-code",
+        label: "SEO Services in Pallavaram",
+        href: "/seo-services-pallavaram",
       },
       {
-        label: "How to scope an MVP without overbuilding it",
-        href: "/blog/how-to-scope-mvp-without-overbuilding",
+        label: "SEO Services in Tambaram",
+        href: "/seo-services-tambaram",
       },
       {
-        label: "Signs you've outgrown spreadsheets and WhatsApp",
-        href: "/blog/signs-outgrown-spreadsheets-whatsapp",
+        label: "How AI is transforming small businesses in India",
+        href: "/blog/how-ai-is-transforming-small-businesses",
       },
       {
-        label: "What is an MVP, really?",
-        href: "/blog/what-is-an-mvp-really",
+        label: "Website builder vs custom-coded systems",
+        href: "/blog/website-builder-vs-custom-coded",
       },
       {
-        label: "Web app development cost — what drives the number",
-        href: "/blog/web-app-development-cost",
+        label: "7 business processes you should automate today",
+        href: "/blog/7-business-processes-you-should-automate-today",
       },
       {
-        label: "User roles and permissions — what to plan first",
-        href: "/blog/user-roles-permissions-planning",
+        label: "How to brief a web design agency",
+        href: "/blog/how-to-brief-a-web-design-agency",
       },
       {
-        label: "In-house vs agency vs freelancer",
-        href: "/blog/in-house-vs-agency-vs-freelancer-web-app",
+        label: "Web design company in Chennai",
+        href: "/services/web-design-chennai",
       },
       {
-        label: "After the MVP launches — how to tell if it's working",
-        href: "/blog/after-mvp-launches-how-to-tell-if-working",
+        label: "Mobile app development Chennai",
+        href: "/services/mobile-app-development",
       },
     ]}
   />
@@ -1171,8 +1613,8 @@ export const MobileAppDevelopment = () => (
     slug="services/mobile-app-development"
     crumbName="Mobile App Development"
     serviceName="Mobile App Development"
-    title="Mobile App Development in Chennai | iOS & Android | SmartPixel"
-    description="Mobile app development company in Chennai. Native iOS, Android and cross-platform React Native apps for startups and businesses."
+    title="Mobile App Development Chennai — iOS & Android | SmartPixel"
+    description="Mobile app development in Chennai for iOS, Android & React Native. Clear timelines, clean UX, and full Play Store / App Store launch support."
     h1="Mobile App Development in Chennai"
     intro={
       <>
@@ -1218,57 +1660,49 @@ export const MobileAppDevelopment = () => (
     ]}
     extraSections={[
       {
-        h2: "Deciding if an app is the right call",
+        h2: "Mobile app scope, stack, and typical timelines",
         body: (
-          <p className="leading-relaxed">
-            Start with{" "}
-            <A to="/blog/do-you-need-a-mobile-app">
-              do you actually need a mobile app, or would a website do
-            </A>{" "}
-            and{" "}
-            <A to="/blog/pwa-vs-native-app">
-              progressive web app vs native app — is a PWA enough
-            </A>
-            . If you've decided to build,{" "}
-            <A to="/blog/ios-first-or-android-first-india">
-              iOS first or Android first for an Indian market launch
-            </A>{" "}
-            and{" "}
-            <A to="/blog/react-native-vs-flutter-vs-native">
-              React Native vs Flutter vs native
-            </A>{" "}
-            cover the two decisions that come next. New to the terms?{" "}
-            <A to="/blog/what-is-react-native-explained">
-              what is React Native, explained plainly
-            </A>{" "}
-            and{" "}
-            <A to="/blog/does-your-app-need-a-backend">
-              do you need a backend for your mobile app
-            </A>{" "}
-            help before you scope.
-          </p>
+          <div className="space-y-4 leading-relaxed">
+            <p>
+              We build iOS and Android apps for Chennai startups, healthcare
+              clinics, logistics teams, and D2C brands using React Native and
+              native modules where hardware or offline performance demands it.
+              If you are still weighing whether to launch a mobile app or a
+              responsive web portal first, compare both on our{" "}
+              <A to="/services/web-app-development">
+                web app development Chennai
+              </A>{" "}
+              page.
+            </p>
+            <p>
+              <strong className="text-foreground/80">Typical timelines:</strong>{" "}
+              A focused MVP mobile app (10–15 screens, OTP login, REST/GraphQL
+              backend, push notifications, and Play Store + App Store
+              submission) takes{" "}
+              <strong className="text-foreground/80">6 to 8 weeks</strong>.
+              Full-featured apps with real-time tracking, in-app payments, or
+              admin dashboards take 8 to 14 weeks.
+            </p>
+          </div>
         ),
       },
-
       {
-        h2: "Cost, launch and what happens after",
+        h2: "Cost breakdown and store launch preparation",
         body: (
           <p className="leading-relaxed">
-            For budgeting, see{" "}
+            For a transparent look at screen count, backend APIs, and Apple/Google
+            developer account fees, read{" "}
             <A to="/blog/mobile-app-cost-chennai">
-              mobile app cost in Chennai — screens, backend and store submission
+              mobile app cost in Chennai — realistic budget tiers
             </A>
-            . Before submitting, read{" "}
-            <A to="/blog/why-apps-get-rejected-app-store">
-              why apps get rejected from the App Store
+            . Need a fast marketing site or landing page to drive app installs?
+            See{" "}
+            <A to="/blog/website-vs-landing-page">
+              website vs landing page
             </A>{" "}
-            and set up{" "}
-            <A to="/blog/crash-reporting-analytics-before-launch">
-              crash reporting and analytics before you launch
-            </A>
-            . If your app is live but not gaining traction, read{" "}
-            <A to="/blog/app-live-no-downloads-now-what">
-              my app is live but getting no downloads — now what
+            and our{" "}
+            <A to="/services/web-design-chennai">
+              web design services in Chennai
             </A>
             .
           </p>
@@ -1277,44 +1711,24 @@ export const MobileAppDevelopment = () => (
     ]}
     extraLinks={[
       {
-        label: "Do you actually need a mobile app?",
-        href: "/blog/do-you-need-a-mobile-app",
-      },
-      {
-        label: "iOS first or Android first for an Indian launch",
-        href: "/blog/ios-first-or-android-first-india",
-      },
-      {
-        label: "React Native vs Flutter vs native",
-        href: "/blog/react-native-vs-flutter-vs-native",
-      },
-      {
-        label: "Why apps get rejected from the App Store",
-        href: "/blog/why-apps-get-rejected-app-store",
-      },
-      {
-        label: "What is React Native, explained plainly",
-        href: "/blog/what-is-react-native-explained",
-      },
-      {
-        label: "Mobile app cost in Chennai",
+        label: "Mobile app cost in Chennai — budget guide",
         href: "/blog/mobile-app-cost-chennai",
       },
       {
-        label: "Progressive web app vs native app",
-        href: "/blog/pwa-vs-native-app",
+        label: "How AI is transforming small businesses in India",
+        href: "/blog/how-ai-is-transforming-small-businesses",
       },
       {
-        label: "My app is live but getting no downloads",
-        href: "/blog/app-live-no-downloads-now-what",
+        label: "Website vs landing page for app launches",
+        href: "/blog/website-vs-landing-page",
       },
       {
-        label: "Do you need a backend for your mobile app?",
-        href: "/blog/does-your-app-need-a-backend",
+        label: "Web app development Chennai",
+        href: "/services/web-app-development",
       },
       {
-        label: "Crash reporting and analytics before you launch",
-        href: "/blog/crash-reporting-analytics-before-launch",
+        label: "Our client work",
+        href: "/our-work",
       },
     ]}
   />
@@ -1329,150 +1743,199 @@ export const DigitalMarketingChennai = () => (
     slug="services/digital-marketing-chennai"
     crumbName="Digital Marketing Chennai"
     serviceName="Digital Marketing"
-    title="Digital Marketing Agency in Chennai | Ads, SEO, Social | SmartPixel"
-    description="Digital marketing agency in Chennai offering Google Ads, Meta Ads, SEO and social media marketing. Lead-focused and measurement-driven."
-    h1="Digital Marketing Agency in Chennai"
+    title="Digital Marketing Chennai | Ads & Social | Smart Pixel"
+    description="Digital marketing agency in Chennai for social media, Google Ads, Meta lead-gen ads & content marketing. Measurable leads, not vanity reach."
+    h1="Digital Marketing Agency in Chennai for Leads & Growth"
     intro={
-      <>
-        We run digital marketing campaigns for Chennai businesses that are
-        measured by one thing: meaningful enquiries. Google Ads, Meta Ads,
-        SEO and content are planned around the customer's journey.
-      </>
+      <div className="space-y-4">
+        <p>
+          <strong>Smart Pixel is a digital marketing agency in Chennai</strong>{" "}
+          focused on paid acquisition, social media marketing, content
+          marketing, and brand positioning—built around measurable enquiries
+          rather than vanity impressions. From our Chrompet studio, we run
+          Google Ads, Meta lead-generation campaigns, and social content
+          programmes that pair cleanly with your landing pages and{" "}
+          <A to="/seo-services-chennai">SEO services in Chennai</A>.
+        </p>
+        <div className="flex flex-wrap gap-3 pt-1">
+          <Link
+            to="/contact"
+            onClick={() =>
+              trackEvent("audit_request", {
+                page: "/services/digital-marketing-chennai",
+                service: "Digital Marketing Chennai",
+              })
+            }
+            className="inline-flex items-center px-5 py-2.5 rounded-lg bg-accent text-accent-foreground font-semibold text-sm hover:opacity-90 transition-opacity"
+          >
+            Get a Custom Proposal
+          </Link>
+          <a
+            href={buildWhatsAppUrl("Digital Marketing", "Chennai")}
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={() =>
+              trackEvent("whatsapp_click", {
+                page: "/services/digital-marketing-chennai",
+                service: "Digital Marketing Chennai",
+              })
+            }
+            className="inline-flex items-center px-5 py-2.5 rounded-lg border border-border text-foreground font-semibold text-sm hover:border-accent hover:text-accent transition-colors"
+          >
+            WhatsApp Our Marketing Team
+          </a>
+        </div>
+      </div>
     }
     what={[
-      "Google Ads (Search, Display, YouTube)",
-      "Meta Ads (Facebook, Instagram)",
-      "Local SEO and Google Business Profile",
-      "Social media content and management",
-      "Landing page design and CRO",
-      "Monthly reporting with useful performance data",
+      "Google Ads management (Search, Display, and local call campaigns)",
+      "Meta lead-generation ads (Instagram & Facebook instant forms + Click-to-WhatsApp)",
+      "Social media marketing & content calendars for Chennai brands",
+      "Content marketing & brand messaging aligned with buyer questions",
+      "Dedicated conversion landing pages & A/B offer testing",
+      "Conversion tracking setup (GA4, Meta Pixel, call & WhatsApp events)",
     ]}
     benefits={[
-      "Generate targeted traffic from multiple channels",
-      "Improve lead quality through focused targeting",
-      "Connect advertising with better landing experiences",
-      "Use reporting to identify what should be improved next",
+      "Capture immediate commercial demand while long-term organic rankings build",
+      "Stop wasting ad budget on broad, irrelevant clicks with tight negative-keyword & geo controls",
+      "Improve lead quality by matching ad copy to dedicated, fast-loading landing pages",
+      "See cost-per-lead and actual enquiries separated clearly from ad impressions",
     ]}
     process={[
-      "Audit + competitor research",
-      "Strategy + creative + landing pages",
-      "Launch campaigns",
-      "Weekly optimization",
-      "Monthly review + scale",
+      "Account, landing page & tracking audit",
+      "Audience, keyword & offer strategy",
+      "Creative, ad copy & landing page build",
+      "Campaign launch & weekly bid/creative optimisation",
+      "Monthly lead-quality review & budget reallocation",
     ]}
     faqs={[
       {
-        q: "What advertising platforms do you manage?",
-        a: "We can manage Google Ads and Meta Ads depending on the business, audience and campaign objectives.",
+        q: "Which digital marketing channels do you manage?",
+        a: "We manage Google Search and Display Ads, Meta (Facebook and Instagram) lead-generation and Click-to-WhatsApp campaigns, social media marketing, and content marketing.",
       },
       {
-        q: "Do you build landing pages?",
-        a: "Yes. Dedicated landing pages can be designed and developed around the campaign's search intent and conversion goal.",
+        q: "How is digital marketing different from SEO?",
+        a: "Paid digital marketing (Google Ads and Meta Ads) generates immediate visibility as long as you fund ad spend, whereas SEO builds compounding organic search visibility. For search-engine work, see our dedicated SEO services in Chennai and local SEO pages.",
       },
       {
-        q: "Do you provide SEO as part of digital marketing?",
-        a: "Yes. SEO can be included alongside paid advertising and content when organic search is part of the overall growth strategy.",
+        q: "How do you prevent wasted ad spend on Google Ads?",
+        a: "We use tight phrase/exact-match keyword grouping, thorough negative-keyword lists, Chennai-specific geographic radius targeting, and dedicated landing pages instead of sending ad clicks to a generic homepage.",
+      },
+      {
+        q: "Do you work with startups and small businesses in Chennai?",
+        a: "Yes. We structure digital marketing for startups and SMBs in Chennai around realistic monthly ad budgets and clear lead-qualification workflows.",
+      },
+      {
+        q: "What do you report every month?",
+        a: "We separate top-of-funnel visibility (impressions, reach, clicks, CTR) from real business outcomes (submitted forms, phone calls, WhatsApp conversations, and cost per qualified lead).",
+      },
+      {
+        q: "Can you integrate Meta lead ads with WhatsApp automation?",
+        a: "Yes. We connect Click-to-WhatsApp ads and Meta instant forms with automated WhatsApp Cloud API follow-ups so enquiries get an instant response.",
       },
     ]}
     extraSections={[
       {
-        h2: "Choosing a channel and a budget",
+        h2: "Who Our Digital Marketing Services Are Built For",
         body: (
-          <p className="leading-relaxed">
-            Start with{" "}
-            <A to="/blog/google-ads-vs-meta-ads-chennai">
-              Google Ads vs Meta Ads — which should you start with
-            </A>{" "}
-            and{" "}
-            <A to="/blog/boosting-post-vs-real-ad-campaign">
-              boosting a post vs running a real ad campaign
-            </A>
-            . Before committing spend, read{" "}
-            <A to="/blog/ad-budget-how-much-to-start">
-              how much ad budget you actually need to start
-            </A>{" "}
-            and{" "}
-            <A to="/blog/diy-ads-vs-hiring-agency">
-              DIY ads vs hiring an agency
-            </A>
-            .
-          </p>
+          <div className="space-y-3 leading-relaxed">
+            <p>
+              Our digital marketing campaigns are built for Chennai clinics,
+              retail showrooms, educational institutes, D2C ecommerce brands,
+              real estate teams, and B2B startups that need predictable inbound
+              leads—without hiring a full-time internal marketing department.
+            </p>
+            <p>
+              Whether you are launching a new service in Chrompet and South
+              Chennai or scaling ecommerce sales across India, we align your
+              social media presence, paid ads, and landing page conversion path
+              before spending your ad budget.
+            </p>
+          </div>
         ),
       },
-
       {
-        h2: "Reading results and fixing underperformance",
+        h2: "How Paid Marketing Works Alongside SEO",
         body: (
-          <p className="leading-relaxed">
-            If clicks aren't turning into enquiries, read{" "}
-            <A to="/blog/clicks-but-no-enquiries-ads">
-              why you're getting clicks but no enquiries
-            </A>{" "}
-            and{" "}
-            <A to="/blog/what-is-cro-landing-page">
-              what is CRO, and why it matters more than ad spend
-            </A>
-            , then apply our{" "}
-            <A to="/blog/landing-page-checklist-ad-conversion">
-              landing page checklist for ad conversion
-            </A>
-            . To interpret your numbers, see{" "}
-            <A to="/blog/how-to-read-ads-reporting">
-              how to read your ads reporting
-            </A>{" "}
-            before deciding whether to{" "}
-            <A to="/blog/pause-or-scale-underperforming-campaign">
-              pause or scale an underperforming campaign
-            </A>
-            , and set expectations with{" "}
-            <A to="/blog/how-long-before-ads-profitable">
-              how long before ads become profitable
-            </A>
-            .
-          </p>
+          <div className="space-y-4 leading-relaxed">
+            <p>
+              Paid ads and organic search reinforce each other when managed
+              together. Google Ads test which headlines and offers convert
+              fastest, while{" "}
+              <A to="/seo-services-chennai">SEO services in Chennai</A> and{" "}
+              <A to="/local-seo-services-chennai">
+                local SEO &amp; Google Maps optimisation
+              </A>{" "}
+              reduce your long-term reliance on paid clicks.
+            </p>
+            <p>
+              Before committing ad spend, read{" "}
+              <A to="/blog/seo-vs-google-ads-which-delivers-better-roi">
+                SEO vs Google Ads: which delivers better ROI
+              </A>{" "}
+              and{" "}
+              <A to="/blog/do-you-need-seo-if-running-google-ads">
+                do you need SEO if you are already running Google Ads
+              </A>
+              . See how tightening keyword targeting cut wasted spend in{" "}
+              <A to="/blog/how-we-stopped-chennai-clinic-wasting-google-ads">
+                how we stopped a Chennai clinic wasting ₹40,000/month on Google Ads
+              </A>
+              .
+            </p>
+          </div>
+        ),
+      },
+      {
+        h2: "Monthly Reporting: Separating Impressions From Real Leads",
+        body: (
+          <div className="space-y-3 leading-relaxed">
+            <p>
+              High reach and cheap clicks mean nothing if your phone is not
+              ringing. Every monthly report separates ad delivery metrics
+              (impressions, clicks, CPC) from actual enquiry metrics (qualified
+              form submissions, WhatsApp chats, and tracked calls).
+            </p>
+            <p>
+              If your site already gets traffic but fails to convert, review{" "}
+              <A to="/blog/why-most-business-websites-never-generate-leads">
+                why most business websites never generate leads
+              </A>{" "}
+              and{" "}
+              <A to="/blog/why-high-google-impressions-fail-to-generate-enquiries">
+                why high impressions fail to generate enquiries
+              </A>
+              . Our campaigns also connect cleanly with{" "}
+              <A to="/whatsapp-automation-chennai">WhatsApp automation</A>.
+            </p>
+          </div>
         ),
       },
     ]}
     extraLinks={[
       {
-        label: "Google Ads vs Meta Ads — which should you start with",
-        href: "/blog/google-ads-vs-meta-ads-chennai",
+        label: "SEO Agency in Chennai",
+        href: "/seo-services-chennai",
       },
       {
-        label: "Boosting a post vs running a real ad campaign",
-        href: "/blog/boosting-post-vs-real-ad-campaign",
+        label: "Local SEO Services in Chennai",
+        href: "/local-seo-services-chennai",
       },
       {
-        label: "How much ad budget do you need to start",
-        href: "/blog/ad-budget-how-much-to-start",
+        label: "SEO vs Google Ads: which delivers better ROI",
+        href: "/blog/seo-vs-google-ads-which-delivers-better-roi",
       },
       {
-        label: "Why you're getting clicks but no enquiries",
-        href: "/blog/clicks-but-no-enquiries-ads",
+        label: "How we stopped a Chennai clinic wasting Google Ads",
+        href: "/blog/how-we-stopped-chennai-clinic-wasting-google-ads",
       },
       {
-        label: "How to read your ads reporting",
-        href: "/blog/how-to-read-ads-reporting",
+        label: "Why most business websites never generate leads",
+        href: "/blog/why-most-business-websites-never-generate-leads",
       },
       {
-        label: "What is CRO, and why it matters more than ad spend",
-        href: "/blog/what-is-cro-landing-page",
-      },
-      {
-        label: "Should you pause or scale an underperforming campaign",
-        href: "/blog/pause-or-scale-underperforming-campaign",
-      },
-      {
-        label: "DIY ads vs hiring an agency",
-        href: "/blog/diy-ads-vs-hiring-agency",
-      },
-      {
-        label: "How long before ads become profitable",
-        href: "/blog/how-long-before-ads-profitable",
-      },
-      {
-        label: "Landing page checklist for ad conversion",
-        href: "/blog/landing-page-checklist-ad-conversion",
+        label: "WhatsApp automation Chennai",
+        href: "/whatsapp-automation-chennai",
       },
     ]}
   />

@@ -134,59 +134,95 @@ export const EcommerceTambaram = () => (
 export const EcommerceChrompet = () => (
   <ServicePage
     slug="ecommerce-website-chrompet"
-    title="Ecommerce Website Development in Chrompet, Chennai | SmartPixel"
-    description="Ecommerce website development in Chrompet, Chennai, with responsive shopping experiences, product catalogues, payments and SEO-ready website structure."
+    title="Ecommerce Website Development in Chrompet | SmartPixel"
+    description="Ecommerce website development in Chrompet, Chennai. Shopify, WooCommerce & custom stores with UPI, GST invoicing & local studio support."
     h1="Ecommerce Website Development in Chrompet, Chennai"
     serviceName="Ecommerce Website Development"
     crumbName="Ecommerce Website Chrompet"
     intro={
       <>
-        SmartPixel is based in <strong>Chrompet, Chennai</strong> and builds
-        ecommerce websites for businesses that want to sell products online
-        with a fast, mobile-friendly and easy-to-manage experience.
+        SmartPixel is headquartered in <strong>Chrompet, Chennai</strong>. We
+        build fast, mobile-first online stores for Chrompet retailers,
+        boutiques, and growing D2C brands—combining in-person product planning
+        with Razorpay/Cashfree payments, GST invoicing, and technical SEO. Explore
+        our full{" "}
+        <a href="/ecommerce-website-chennai" className="text-accent underline">
+          Chennai ecommerce development services
+        </a>
+        .
       </>
     }
     what={[
-      "Ecommerce website design",
-      "Product catalogue development",
-      "Category and navigation structure",
-      "Payment gateway integration",
-      "Checkout functionality",
-      "WhatsApp integration",
-      "SEO-ready ecommerce architecture",
+      "Custom storefront, Shopify, or WooCommerce build tailored to your SKU count",
+      "Mobile-first category filters, variant selectors, and fast image compression",
+      "Razorpay, Cashfree, or PayU integration with UPI, cards, and netbanking",
+      "GST-compliant invoicing and automated Shiprocket / Delhivery shipping rules",
+      "WhatsApp order confirmations and abandoned-cart recovery notifications",
+      "Clean canonical URLs, Product JSON-LD schema, and category SEO structure",
+      "In-person studio sessions in Chrompet for photography and team training",
     ]}
     benefits={[
-      "Professional online product presentation",
-      "Simple customer navigation",
-      "Mobile-friendly shopping",
-      "Online payment capability",
-      "Better product and category organisation",
+      "Sit down in person at our Chrompet studio to map categories and checkout flow",
+      "Turn local GST Road and Radha Nagar footfall into repeat pan-India online orders",
+      "Eliminate checkout friction with one-page UPI and COD verification options",
+      "Own a fast, search-indexable store rather than relying solely on marketplace commissions",
+      "Scale smoothly from a 20-product boutique launch to a multi-thousand-SKU catalogue",
     ]}
     process={[
-      "Review products and business requirements",
-      "Plan categories and website structure",
-      "Design the ecommerce interface",
-      "Develop products and shopping functionality",
-      "Integrate payment and communication tools",
-      "Test the complete customer journey",
-      "Launch the website",
+      "In-person kickoff in Chrompet to review your products, margins, and shipping workflow",
+      "Category tree and URL architecture planning for both shoppers and Google",
+      "Mobile-first UI design with clear product photography and size/variant guides",
+      "Storefront development, payment gateway KYC guidance, and GST tax setup",
+      "End-to-end test orders covering UPI, cards, COD, refunds, and WhatsApp alerts",
+      "Launch, Google Search Console indexing check, and hands-on admin training",
+    ]}
+    extraSections={[
+      {
+        h2: "Why Chrompet Retail & D2C Brands Build With Our Local Studio",
+        body: (
+          <>
+            <p className="leading-relaxed text-muted-foreground">
+              Retailers along GST Road, Radha Nagar, and MIT Chrompet often start
+              selling via Instagram DMs or WhatsApp broadcasts—only to hit a wall
+              managing sizes, stock counts, and payment screenshots manually.
+              Moving to your own ecommerce website automates inventory, UPI
+              collection, and shipping labels while keeping your brand front and
+              centre.
+            </p>
+            <p className="leading-relaxed text-muted-foreground">
+              See how we took a Tamil Nadu D2C store from launch to first organic
+              sales in 30 days in our{" "}
+              <a
+                href="/blog/made-in-sivakasi-organic-sales-first-month"
+                className="text-accent underline font-medium"
+              >
+                Made in Sivakasi ecommerce SEO report
+              </a>
+              , or return to our main{" "}
+              <a
+                href="/ecommerce-website-chennai"
+                className="text-accent underline font-medium"
+              >
+                Ecommerce Website Development Chennai
+              </a>{" "}
+              page.
+            </p>
+          </>
+        ),
+      },
     ]}
     faqs={[
       {
-        q: "Is SmartPixel based in Chrompet?",
-        a: "Yes. SmartPixel is based in Chrompet, Chennai and works with ecommerce businesses locally as well as clients across India.",
+        q: "Can I meet your team in Chrompet before starting my ecommerce store?",
+        a: "Yes. Our studio is in Chrompet, Chennai. You can bring product samples, discuss catalogue structure, and review prototypes in person.",
       },
       {
-        q: "Can you build an ecommerce website for my Chrompet business?",
-        a: "Yes. We can build an ecommerce website around your products, customers, payment requirements and business workflow.",
+        q: "Which ecommerce platform do you recommend for Chrompet businesses?",
+        a: "For fast D2C launches we often recommend Shopify or WooCommerce; for custom pricing rules or multi-vendor workflows we build custom React/Node storefronts.",
       },
       {
-        q: "Can you integrate payment gateways?",
-        a: "Yes. Payment gateway integration can be included based on the requirements of the ecommerce project.",
-      },
-      {
-        q: "Can you connect WhatsApp to the store?",
-        a: "Yes. WhatsApp can be used for product enquiries and customer communication.",
+        q: "Do you set up UPI payments, COD, and GST invoicing?",
+        a: "Yes. We integrate Razorpay, PayU, or Cashfree with UPI, configure Cash-on-Delivery rules, and set up GST-ready invoices.",
       },
     ]}
   />

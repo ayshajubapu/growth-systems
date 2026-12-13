@@ -28,7 +28,7 @@ const NotFound = () => {
         <ul className="flex flex-wrap justify-center gap-3 mb-8 text-sm">
           <li><Link to="/" className="underline hover:text-accent">Home</Link></li>
           <li><Link to="/services" className="underline hover:text-accent">Services</Link></li>
-          <li><Link to="/portfolio" className="underline hover:text-accent">Portfolio</Link></li>
+          <li><Link to="/our-work" className="underline hover:text-accent">Our Work</Link></li>
           <li><Link to="/blog" className="underline hover:text-accent">Blog</Link></li>
           <li><Link to="/contact" className="underline hover:text-accent">Contact</Link></li>
         </ul>
